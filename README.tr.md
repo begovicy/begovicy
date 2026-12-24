@@ -39,6 +39,7 @@ CSV dosyalarını kendi bilgisayarınızda analiz edin, farklı veri kümelerini
 | [Reprostamp](https://github.com/begovicy/reprostamp) | Dosya bütünlüğü ve SHA-256 manifestleri |
 | [Signalprobe](https://github.com/begovicy/signalprobe) | HTTP servis erişilebilirliği ve gecikme gözlemleri |
 | [Envshape](https://github.com/begovicy/envshape) | Ortam değişkenleri ve yapılandırma doğrulaması |
+| [Rainwater Balance](https://github.com/begovicy/rainwater-balance) | Yağmur suyu depolama, içme dışı su talebi ve kuraklık senaryoları |
 
 Her proje için kaynak koduna, örnek verilere, sürümlere ve test sonuçlarına ilgili repodan ulaşabilirsiniz. İngilizce teknik belgeler ana referanstır.
 
