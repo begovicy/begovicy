@@ -1,8 +1,14 @@
 <div align="center">
   <img src="./assets/hero.svg" width="100%" alt="BEGOVIC — Build with intent." />
   <p><strong>Backend · Developer tooling · Automation</strong></p>
-  <p>Building focused tools for reliable services, better workflows and less operational friction.</p>
+  <p>Building open infrastructure for reproducible computation, intelligent systems and reliable engineering.</p>
 </div>
+
+## Flagship research project
+
+**[MERIDIAN](https://github.com/begovicy/meridian-lab)** - Local-first experiment orchestration and verifiable artifacts for AI, science and engineering.
+
+[Research roadmap](https://github.com/begovicy/meridian-lab/blob/main/ROADMAP.md) | [Prototype release](https://github.com/begovicy/meridian-lab/releases/tag/v0.1.0)
 
 ## Open source
 
