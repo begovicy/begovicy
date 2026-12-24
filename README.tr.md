@@ -8,6 +8,12 @@ Türkiye'deki ve dünyadaki geliştiricilerin, araştırmacıların ve öğrenci
 
 ## Öne çıkan uygulamalar
 
+### [Hane](https://github.com/begovicy/hane)
+
+[![Hane Türkçe bütçe uygulaması, kurgusal örnek veriler](https://raw.githubusercontent.com/begovicy/hane/main/docs/hane-desktop.png)](https://github.com/begovicy/hane)
+
+Gelir, gider, fatura, taksit ve düzenli ödemeleri takip edin. Türk lirası ve kuruş hesabı, yaklaşan ödemeler, 12 aylık görünüm, Excel CSV ve JSON yedekleme. Çevrimdışı ve üyelik gerektirmeden çalışır. [İndir](https://github.com/begovicy/hane/releases/tag/v0.1.0) · [Mobil görünüm](https://github.com/begovicy/hane/blob/main/docs/hane-mobile.png)
+
 ### [Fieldwork](https://github.com/begovicy/fieldwork)
 
 [![Fieldwork çalışan uygulama görüntüsü](https://raw.githubusercontent.com/begovicy/fieldwork/main/docs/explorer.png)](https://github.com/begovicy/fieldwork)
@@ -55,6 +61,7 @@ Altyazıları yerel medya ile eşleştirin, zamanlamayı düzeltin, okunabilirli
 | [Circuit Lab](https://github.com/begovicy/circuit-lab) | DC elektronik devre analizi, akım ve güç dengesi, bileşen taraması |
 | [File Twin](https://github.com/begovicy/file-twin) | Dosya silmeden aynı içeriğe sahip dosyaları bulma ve çevrimdışı raporlama |
 | [Caption Workbench](https://github.com/begovicy/caption-workbench) | Çevrimdışı altyazı düzenleme ve erişilebilir medya üretimi |
+| [Hane](https://github.com/begovicy/hane) | Türkçe hane bütçesi, taksit, fatura ve ödeme planlama |
 
 Her proje için kaynak koduna, örnek verilere, sürümlere ve test sonuçlarına ilgili repodan ulaşabilirsiniz. İngilizce teknik belgeler ana referanstır.
 
