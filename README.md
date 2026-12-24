@@ -16,6 +16,8 @@ Independent work on scientific computing and reliable software.
 
 **[Genesis Survival](https://github.com/begovicy/genesis-survival)** — Kaplan–Meier estimation and restricted mean survival time for right-censored research data. Synthetic examples only; not clinically validated.
 
+**[Planar Estimation](https://github.com/begovicy/planar-estimation)** ? recover position and velocity from noisy or incomplete sensor logs; export estimates to CSV or JSON. [Example data and result](https://github.com/begovicy/planar-estimation#what-you-can-do-with-it).
+
 ## Engineering tools
 
 | Repository | Purpose |
