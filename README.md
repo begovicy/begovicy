@@ -12,6 +12,7 @@
 | [signalprobe](https://github.com/begovicy/signalprobe) | Monitor HTTP health with a small, dependency-free CLI. |
 | [reprostamp](https://github.com/begovicy/reprostamp) | Reproducible research artifact manifests and integrity checks. |
 | [evaldelta](https://github.com/begovicy/evaldelta) | Paired evaluation of AI models and system versions. |
+| [frameaudit](https://github.com/begovicy/frameaudit) | Frame-time performance metrics for game and rendering QA. |
 
 ## Engineering focus
 
