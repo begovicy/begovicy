@@ -1,51 +1,36 @@
-<div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="BEGOVIC — Build with intent." />
-  <p><strong>Backend · Developer tooling · Automation</strong></p>
-  <p>Building open infrastructure for reproducible computation, intelligent systems and reliable engineering.</p>
-</div>
+# BEGOVIC
 
-## Flagship research project
+Open-source research software for reproducible computation, numerical modeling and dependable systems. The current portfolio consists of independently runnable experimental tools; the long-term objective is a shared research infrastructure supporting multiple scientific and engineering domains.
 
-**[MERIDIAN](https://github.com/begovicy/meridian-lab)** - Local-first experiment orchestration and verifiable artifacts for AI, science and engineering.
+## Research software
 
-[Research roadmap](https://github.com/begovicy/meridian-lab/blob/main/ROADMAP.md) | [Prototype release](https://github.com/begovicy/meridian-lab/releases/tag/v0.1.0)
+| Project | Research capability | Current release |
+| :--- | :--- | :--- |
+| [Meridian](https://github.com/begovicy/meridian-lab) | Local DAG orchestration, experiment repetition and artifact provenance | [0.2.0](https://github.com/begovicy/meridian-lab/releases/tag/v0.2.0) |
+| [Orbitlab](https://github.com/begovicy/orbitlab) | Numerical integrators validated against an analytical two-body solution | [0.2.0](https://github.com/begovicy/orbitlab/releases/tag/v0.2.0) |
+| [Evaldelta](https://github.com/begovicy/evaldelta) | Paired and clustered bootstrap evaluation of model scores | [0.2.0](https://github.com/begovicy/evaldelta/releases/tag/v0.2.0) |
+| [Frameaudit](https://github.com/begovicy/frameaudit) | Frame-time distributions, temporal stutter diagnostics and regression gates | [0.2.0](https://github.com/begovicy/frameaudit/releases/tag/v0.2.0) |
 
-## Open source
+## Shared engineering infrastructure
 
-| Project | Purpose |
+| Project | Capability |
 | :--- | :--- |
-| [envshape](https://github.com/begovicy/envshape) | Validate environment contracts without logging secret values. |
-| [signalprobe](https://github.com/begovicy/signalprobe) | Monitor HTTP health with a small, dependency-free CLI. |
-| [reprostamp](https://github.com/begovicy/reprostamp) | Reproducible research artifact manifests and integrity checks. |
-| [evaldelta](https://github.com/begovicy/evaldelta) | Paired evaluation of AI models and system versions. |
-| [frameaudit](https://github.com/begovicy/frameaudit) | Frame-time performance metrics for game and rendering QA. |
-| [orbitlab](https://github.com/begovicy/orbitlab) | Reproducible experiments in idealized orbital dynamics. |
+| [Reprostamp](https://github.com/begovicy/reprostamp) | Deterministic file manifests, integrity verification and offline diffs |
+| [Signalprobe](https://github.com/begovicy/signalprobe) | Bounded synthetic availability measurements and objective gates |
+| [Envshape](https://github.com/begovicy/envshape) | Configuration contracts without reporting secret values |
 
-## Engineering focus
+## Reproducible experiments
 
-- Node.js applications and event-driven systems
-- Developer experience, configuration validation and service reliability
-- Reproducible research and statistical evaluation tooling
-- Discord integrations, MongoDB and automation
+The [Meridian–Orbitlab integration](https://github.com/begovicy/meridian-lab/blob/main/docs/physics-workflow.md) executes two numerical trajectory calculations, compares their convergence, and repeats the entire workflow in fresh workspaces. The local integration experiment completed three times with matching declared artifact digests. It demonstrates repeatability on one machine, not independent scientific replication.
 
-## Build principles
+The [Orbitlab numerical validation protocol](https://github.com/begovicy/orbitlab/blob/main/docs/validation.md) documents the analytical reference, error definitions, and convergence measurements. Raw benchmark results and the implementation are public.
 
-```text
-01 / Keep interfaces predictable.
-02 / Test behavior, not promises.
-03 / Make failure useful.
-04 / Document the trade-offs.
-```
+## Research direction
 
-<p align="center">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E" />
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=83C66B" />
-  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-161B22?style=for-the-badge&amp;logo=mongodb&amp;logoColor=47A248" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&amp;logo=git&amp;logoColor=F05032" />
-</p>
+Current work concentrates on reproducibility and dependable computational tools. Planned research directions include computational biology, energy systems, autonomous systems, and scientific machine learning. These are future investigation areas, not completed technologies or claims of discovery.
 
-<p align="center"><sub>OPEN SOURCE / CONTINUOUS IMPROVEMENT</sub></p>
+## Open development
 
-## Open development and software trust
+All seven software projects publish their implementation, tests and MIT license. Each repository documents its security boundaries and supports private vulnerability reporting. The current releases are early-stage prototypes; independent review, production validation and broader platform testing remain outstanding.
 
-The seven public software projects in this portfolio publish their implementation, tests and MIT license. Review the repository's source and SECURITY.md before use. The documented workflows run from source rather than requiring a separate opaque executable. Project security boundaries are documented individually; independent audits and production certification are not claimed. Vulnerability reports and reproducible bug reports are welcome.
+Issues, reproducible bug reports, methodological criticism and contributions are welcome.
