@@ -84,7 +84,7 @@ The figures use simulated or fabricated data; they are not measurements from dep
 
 | Project | What it does |
 | :--- | :--- |
-| [File Twin](https://github.com/begovicy/file-twin) | Find matching files without deleting anything; review local HTML or JSON reports. [Example report](https://github.com/begovicy/file-twin/blob/main/docs/example.png). |
+| [File Twin](https://github.com/begovicy/file-twin) | Find matching files without deleting anything; review local HTML or JSON reports. [Desktop application](https://github.com/begovicy/file-twin/blob/main/docs/desktop-modern.png) · [Download](https://github.com/begovicy/file-twin/releases/tag/v0.3.0). |
 
 ### Software engineering
 
