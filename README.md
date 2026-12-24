@@ -45,3 +45,7 @@
 </p>
 
 <p align="center"><sub>OPEN SOURCE / CONTINUOUS IMPROVEMENT</sub></p>
+
+## Open development and software trust
+
+The seven public software projects in this portfolio publish their implementation, tests and MIT license. Review the repository's source and SECURITY.md before use. The documented workflows run from source rather than requiring a separate opaque executable. Project security boundaries are documented individually; independent audits and production certification are not claimed. Vulnerability reports and reproducible bug reports are welcome.
