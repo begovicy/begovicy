@@ -61,7 +61,14 @@ All four applications run locally. Images are captures of working software using
   </tr>
 </table>
 
-The figures use simulated or fabricated data; they are not measurements from deployed robots, spacecraft or clinical studies.
+### Reproducible numerical results
+
+| Experiment | Result | Reproduce |
+| :--- | :--- | :--- |
+| Orbital integration | At 1,024 steps over one normalized elliptic period (e = 0.3), RK4 maximum position error was 1.60 × 10⁻⁹; observed convergence order was 4.07. | [Method and benchmark](https://github.com/begovicy/orbitlab#validation-results) |
+| State estimation | Over 64 synthetic trials with outliers and missing observations, median position RMSE was 2.274 without gating, 1.024 with gating and 0.438 with offline smoothing. | [Experiment and limitations](https://github.com/begovicy/planar-estimation#numerical-experiments) |
+
+These are local, idealized numerical experiments, not measurements from deployed robots, spacecraft or clinical studies. The smoother uses future observations; gating slightly worsened the clean-data experiment. Independent validation is still needed.
 
 ## Project directory
 
