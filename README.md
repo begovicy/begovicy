@@ -175,7 +175,7 @@ Public release history, source and automated test runs. Some cross-platform chec
 
 Open to reproducible research, technical feedback and scoped collaborations with developers, students and research groups in Türkiye and internationally. Contributions in English and Turkish are welcome.
 
-[Product quality standards and roadmap](QUALITY.md) · [Contribution guide](CONTRIBUTING.md) · [Propose a collaboration](https://github.com/begovicy/begovicy/issues/new) · [Türkçe proje rehberi](README.tr.md)
+[Product quality standards and roadmap](QUALITY.md) · [Latest verification — 365 local tests](verification/2026-12-25.md) · [Contribution guide](CONTRIBUTING.md) · [Propose a collaboration](https://github.com/begovicy/begovicy/issues/new) · [Türkçe proje rehberi](README.tr.md)
 
 ## Working principles
 
