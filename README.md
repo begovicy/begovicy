@@ -1,36 +1,103 @@
 # Begovic
 
-Independent work on scientific computing and reliable software.
+**Open-source software for science, engineering and everyday use.**
 
-## Selected work
+Building tools that make computation easier to inspect, reproduce and use. The work spans scientific computing, data analysis, robotics, machine learning evaluation and reliable software.
 
-**[Fieldwork](https://github.com/begovicy/fieldwork)** — a local data workspace for CSV analysis, saved queries and shareable, reproducible result bundles. [Application screenshot](https://github.com/begovicy/fieldwork/blob/main/docs/workspace.png) / [Example analysis](https://github.com/begovicy/fieldwork/blob/main/examples/community-energy.zip).
+[Projects](#project-directory) · [Research and results](#research-and-results) · [Releases](#release-and-test-status) · [All repositories](https://github.com/begovicy?tab=repositories)
 
+## Software you can use
 
-**[Orbitlab](https://github.com/begovicy/orbitlab)** — numerical orbital dynamics, with an analytical Kepler reference and a local browser interface.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/begovicy/fieldwork"><img src="https://raw.githubusercontent.com/begovicy/fieldwork/main/docs/workspace.png" alt="Fieldwork running a real local SQL analysis" width="100%"></a>
+      <h3><a href="https://github.com/begovicy/fieldwork">Fieldwork</a></h3>
+      Analyze CSV files locally, combine datasets, inspect data quality and share reproducible result bundles without sending your data to a remote service.
+      <p><a href="https://github.com/begovicy/fieldwork#start">Get started</a> · <a href="https://github.com/begovicy/fieldwork/blob/main/examples/community-energy.zip">Example analysis</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/begovicy/orbitlab"><img src="https://raw.githubusercontent.com/begovicy/orbitlab/main/assets/workbench.png" alt="Orbitlab showing the trajectory and numerical error plots of an actual integration" width="100%"></a>
+      <h3><a href="https://github.com/begovicy/orbitlab">Orbitlab</a></h3>
+      Explore orbital dynamics, compare numerical integrators against an analytical reference, and inspect the trajectory and error at any sampled time.
+      <p><a href="https://github.com/begovicy/orbitlab#interactive-browser-workbench">Get started</a> · <a href="https://github.com/begovicy/orbitlab/blob/main/assets/demo.mp4">Simulation video</a></p>
+    </td>
+  </tr>
+</table>
 
-[![Orbitlab running a numerical experiment](https://raw.githubusercontent.com/begovicy/orbitlab/main/assets/workbench.png)](https://github.com/begovicy/orbitlab#interactive-browser-workbench)
+Both applications run locally. The images are captures of the working software.
 
-[Run locally](https://github.com/begovicy/orbitlab#interactive-browser-workbench) · [Validation](https://github.com/begovicy/orbitlab/blob/main/docs/validation.md) · [Release 0.3.1](https://github.com/begovicy/orbitlab/releases/tag/v0.3.1)
+## Research and results
 
-**[Meridian](https://github.com/begovicy/meridian-lab)** — repeat computational experiments in fresh workspaces and compare artifact hashes. See the [physics workflow](https://github.com/begovicy/meridian-lab/blob/main/docs/physics-workflow.md), which has been exercised in three local repetitions.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/begovicy/planar-estimation"><img src="https://raw.githubusercontent.com/begovicy/planar-estimation/main/docs/replay.svg" alt="Comparison of simulated truth, Kalman filter, gated filter and offline smoother" width="100%"></a>
+      <h3><a href="https://github.com/begovicy/planar-estimation">State estimation</a></h3>
+      Recover position and velocity from noisy or incomplete sensor logs. Compare estimates against a known synthetic trajectory.
+      <p><a href="https://github.com/begovicy/planar-estimation/blob/main/examples/noisy-replay.csv">Input data</a> · <a href="https://github.com/begovicy/planar-estimation/blob/main/examples/estimated-replay.csv">Output</a> · <a href="https://github.com/begovicy/planar-estimation/tree/main/benchmarks">Benchmarks</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/begovicy/prometheus-thermal"><img src="https://raw.githubusercontent.com/begovicy/prometheus-thermal/main/assets/demo.gif" alt="Computed temperature evolution across layers of a material" width="100%"></a>
+      <h3><a href="https://github.com/begovicy/prometheus-thermal">Thermal modeling</a></h3>
+      Model heat transport through layered materials using a conservative finite-volume method. Inspect energy balance and numerical convergence.
+      <p><a href="https://github.com/begovicy/prometheus-thermal/blob/main/docs/numerics.md">Method</a> · <a href="https://github.com/begovicy/prometheus-thermal/tree/main/benchmarks">Benchmarks</a> · <a href="https://github.com/begovicy/prometheus-thermal/blob/main/assets/demo.mp4">Video</a></p>
+    </td>
+  </tr>
+</table>
 
-**[Prometheus Thermal](https://github.com/begovicy/prometheus-thermal)** — finite-volume heat conduction in layered materials, with analytical convergence benchmarks.
+The figures use simulated or fabricated data; they are not measurements from deployed robots, spacecraft or clinical studies.
 
-**[Genesis Survival](https://github.com/begovicy/genesis-survival)** — Kaplan–Meier estimation and restricted mean survival time for right-censored research data. Synthetic examples only; not clinically validated.
+## Project directory
 
-**[Planar Estimation](https://github.com/begovicy/planar-estimation)** ? recover position and velocity from noisy or incomplete sensor logs; export estimates to CSV or JSON. [Example data and result](https://github.com/begovicy/planar-estimation#what-you-can-do-with-it).
+### Scientific computing
 
-## Engineering tools
+| Project | What it does |
+| :--- | :--- |
+| [Orbitlab](https://github.com/begovicy/orbitlab) | Simulate idealized two-body dynamics and verify numerical convergence. |
+| [Prometheus Thermal](https://github.com/begovicy/prometheus-thermal) | Solve one-dimensional heat conduction in layered materials. |
+| [Genesis Survival](https://github.com/begovicy/genesis-survival) | Estimate survival curves and restricted mean survival time from right-censored data. Research use only. |
+| [Planar Estimation](https://github.com/begovicy/planar-estimation) | Estimate state from irregular, noisy position observations and export uncertainty. |
 
-| Repository | Purpose |
-| --- | --- |
-| [Evaldelta](https://github.com/begovicy/evaldelta) | Matched and clustered bootstrap evaluation |
-| [Frameaudit](https://github.com/begovicy/frameaudit) | Frame-time analysis and performance regression gates |
-| [Reprostamp](https://github.com/begovicy/reprostamp) | File manifests and integrity verification |
-| [Signalprobe](https://github.com/begovicy/signalprobe) | HTTP availability observations and error budgets |
-| [Envshape](https://github.com/begovicy/envshape) | Environment configuration validation |
+### Data and research infrastructure
 
-All projects and the media-generation code in this profile are [MIT-licensed](LICENSE). Current versions are research prototypes, with local tests and documented limitations. Independent validation and security review are outstanding.
+| Project | What it does |
+| :--- | :--- |
+| [Fieldwork](https://github.com/begovicy/fieldwork) | Import, inspect and analyze CSV data in a local browser workspace. |
+| [Meridian](https://github.com/begovicy/meridian-lab) | Execute experiment workflows, record artifact hashes and check repeatability. |
+| [Evaldelta](https://github.com/begovicy/evaldelta) | Compare paired model scores with bootstrap uncertainty estimates. |
+| [Reprostamp](https://github.com/begovicy/reprostamp) | Create and verify SHA-256 file manifests. |
 
-[All repositories](https://github.com/begovicy?tab=repositories)
+### Software engineering
+
+| Project | What it does |
+| :--- | :--- |
+| [Frameaudit](https://github.com/begovicy/frameaudit) | Diagnose frame pacing and compare performance captures. |
+| [Signalprobe](https://github.com/begovicy/signalprobe) | Observe HTTP availability, latency and error budgets. |
+| [Envshape](https://github.com/begovicy/envshape) | Validate environment configuration without exposing secret values. |
+
+## Release and test status
+
+Source, examples, release history and automated test workflows are public. Follow the links to inspect the actual results rather than a static status badge.
+
+| Project | Releases | CI |
+| :--- | :---: | :---: |
+| [fieldwork](https://github.com/begovicy/fieldwork) | [Versions](https://github.com/begovicy/fieldwork/releases) | [Runs](https://github.com/begovicy/fieldwork/actions) |
+| [orbitlab](https://github.com/begovicy/orbitlab) | [Versions](https://github.com/begovicy/orbitlab/releases) | [Runs](https://github.com/begovicy/orbitlab/actions) |
+| [meridian-lab](https://github.com/begovicy/meridian-lab) | [Versions](https://github.com/begovicy/meridian-lab/releases) | [Runs](https://github.com/begovicy/meridian-lab/actions) |
+| [planar-estimation](https://github.com/begovicy/planar-estimation) | [Versions](https://github.com/begovicy/planar-estimation/releases) | [Runs](https://github.com/begovicy/planar-estimation/actions) |
+| [prometheus-thermal](https://github.com/begovicy/prometheus-thermal) | [Versions](https://github.com/begovicy/prometheus-thermal/releases) | [Runs](https://github.com/begovicy/prometheus-thermal/actions) |
+| [genesis-survival](https://github.com/begovicy/genesis-survival) | [Versions](https://github.com/begovicy/genesis-survival/releases) | [Runs](https://github.com/begovicy/genesis-survival/actions) |
+| [evaldelta](https://github.com/begovicy/evaldelta) | [Versions](https://github.com/begovicy/evaldelta/releases) | [Runs](https://github.com/begovicy/evaldelta/actions) |
+| [frameaudit](https://github.com/begovicy/frameaudit) | [Versions](https://github.com/begovicy/frameaudit/releases) | [Runs](https://github.com/begovicy/frameaudit/actions) |
+| [reprostamp](https://github.com/begovicy/reprostamp) | [Versions](https://github.com/begovicy/reprostamp/releases) | [Runs](https://github.com/begovicy/reprostamp/actions) |
+| [signalprobe](https://github.com/begovicy/signalprobe) | [Versions](https://github.com/begovicy/signalprobe/releases) | [Runs](https://github.com/begovicy/signalprobe/actions) |
+| [envshape](https://github.com/begovicy/envshape) | [Versions](https://github.com/begovicy/envshape/releases) | [Runs](https://github.com/begovicy/envshape/actions) |
+
+## Working principles
+
+Publish working source, documented methods and examples that others can run. Keep limitations visible, use reproducible numerical experiments where possible, and welcome bug reports with minimal reproducible inputs.
+
+All eleven software projects are MIT-licensed. Current versions are early-stage software and research prototypes; independent reviews and deployment-specific validation remain necessary.
+
+[Profile source and media tools](https://github.com/begovicy/begovicy) · [MIT license](LICENSE)
