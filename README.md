@@ -19,6 +19,7 @@
 | [reprostamp](https://github.com/begovicy/reprostamp) | Reproducible research artifact manifests and integrity checks. |
 | [evaldelta](https://github.com/begovicy/evaldelta) | Paired evaluation of AI models and system versions. |
 | [frameaudit](https://github.com/begovicy/frameaudit) | Frame-time performance metrics for game and rendering QA. |
+| [orbitlab](https://github.com/begovicy/orbitlab) | Reproducible experiments in idealized orbital dynamics. |
 
 ## Engineering focus
 
