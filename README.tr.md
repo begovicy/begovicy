@@ -12,7 +12,7 @@ Türkiye'deki ve dünyadaki geliştiricilerin, araştırmacıların ve öğrenci
 
 [![Belge — çalışan PDF düzenleme uygulaması](https://raw.githubusercontent.com/begovicy/belge/main/docs/demo.gif)](https://github.com/begovicy/belge)
 
-PDF sayfalarını cihazınızda görsel olarak sıralayın, döndürün, çoğaltın ve birleştirin. Türkçe arayüz ve yerel PDF çıktısı. [Kurulum ve kaynak kodu](https://github.com/begovicy/belge/releases/tag/v0.1.0) · [Video](https://github.com/begovicy/belge/blob/main/docs/demo.mp4)
+PDF sayfalarını cihazınızda görsel olarak sıralayın, döndürün, çoğaltın ve birleştirin. Açık/koyu tema, ayarlanabilir sayfa görünümü, sayfa aralıkları ve yerel PDF çıktısı. [Kurulum ve kaynak kodu](https://github.com/begovicy/belge/releases/tag/v0.2.0) · [Video](https://github.com/begovicy/belge/blob/main/docs/demo.mp4)
 
 ### [Hane](https://github.com/begovicy/hane)
 
