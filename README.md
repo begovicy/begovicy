@@ -11,9 +11,9 @@ Building tools that make computation easier to inspect, reproduce and use. The w
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/begovicy/fieldwork"><img src="https://raw.githubusercontent.com/begovicy/fieldwork/main/docs/workspace.png" alt="Fieldwork running a real local SQL analysis" width="100%"></a>
+      <a href="https://github.com/begovicy/fieldwork"><img src="https://raw.githubusercontent.com/begovicy/fieldwork/main/docs/explorer.png" alt="Fieldwork running a real local SQL analysis" width="100%"></a>
       <h3><a href="https://github.com/begovicy/fieldwork">Fieldwork</a></h3>
-      Analyze CSV files locally, combine datasets, inspect data quality and share reproducible result bundles without sending your data to a remote service.
+      Explore CSV files visually without SQL, filter and summarize records, create charts, download results, or build reproducible analyses. Runs entirely on your computer.
       <p><a href="https://github.com/begovicy/fieldwork#start">Get started</a> · <a href="https://github.com/begovicy/fieldwork/blob/main/examples/community-energy.zip">Example analysis</a></p>
     </td>
     <td width="50%" valign="top">
@@ -75,7 +75,7 @@ The figures use simulated or fabricated data; they are not measurements from dep
 
 | Project | What it does |
 | :--- | :--- |
-| [Fieldwork](https://github.com/begovicy/fieldwork) | Import, inspect and analyze CSV data in a local browser workspace. |
+| [Fieldwork](https://github.com/begovicy/fieldwork) | Explore CSV data with visual summaries, charts, SQL and local exports. |
 | [Meridian](https://github.com/begovicy/meridian-lab) | Execute experiment workflows, record artifact hashes and check repeatability. |
 | [Evaldelta](https://github.com/begovicy/evaldelta) | Compare paired model scores with bootstrap uncertainty estimates. |
 | [Reprostamp](https://github.com/begovicy/reprostamp) | Create and verify SHA-256 file manifests. |
