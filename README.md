@@ -10,11 +10,14 @@
 | :--- | :--- |
 | [envshape](https://github.com/begovicy/envshape) | Validate environment contracts without logging secret values. |
 | [signalprobe](https://github.com/begovicy/signalprobe) | Monitor HTTP health with a small, dependency-free CLI. |
+| [reprostamp](https://github.com/begovicy/reprostamp) | Reproducible research artifact manifests and integrity checks. |
+| [evaldelta](https://github.com/begovicy/evaldelta) | Paired evaluation of AI models and system versions. |
 
 ## Engineering focus
 
 - Node.js applications and event-driven systems
 - Developer experience, configuration validation and service reliability
+- Reproducible research and statistical evaluation tooling
 - Discord integrations, MongoDB and automation
 
 ## Build principles
