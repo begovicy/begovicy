@@ -1,6 +1,6 @@
-# Begovic
+# BEGOVIC
 
-**Bilim, mühendislik ve günlük kullanım için açık kaynak yazılımlar.**
+**Açık mühendislik. Tekrarlanabilir bilim. Gerçek kullanım değeri.**
 
 Türkiye'deki ve dünyadaki geliştiricilerin, araştırmacıların ve öğrencilerin kullanabileceği, inceleyebileceği ve geliştirebileceği yazılımlar.
 
@@ -24,6 +24,18 @@ CSV dosyalarını SQL bilmeden kendi bilgisayarınızda inceleyin; verileri grup
 
 [Kurulum ve kullanım](https://github.com/begovicy/orbitlab#interactive-browser-workbench) · [Doğrulama](https://github.com/begovicy/orbitlab/blob/main/docs/validation.md)
 
+### [File Twin](https://github.com/begovicy/file-twin)
+
+[![File Twin masaüstü uygulaması](https://raw.githubusercontent.com/begovicy/file-twin/main/docs/desktop-modern.png)](https://github.com/begovicy/file-twin)
+
+Dosyalarınızı silmeden aynı içeriğe sahip kopyaları bulun, sonuçları inceleyin ve raporlayın. [Windows sürümünü indir](https://github.com/begovicy/file-twin/releases/tag/v0.3.0).
+
+### [Caption Workbench](https://github.com/begovicy/caption-workbench)
+
+[![Caption Workbench çalışan altyazı düzenleyicisi](https://raw.githubusercontent.com/begovicy/caption-workbench/main/docs/workbench.png)](https://github.com/begovicy/caption-workbench)
+
+Altyazıları yerel medya ile eşleştirin, zamanlamayı düzeltin, okunabilirliği inceleyin ve SRT/WebVTT biçiminde dışa aktarın. Dosya yükleme veya üyelik gerektirmez.
+
 ## Projeler
 
 | Proje | Kullanım alanı |
@@ -42,6 +54,7 @@ CSV dosyalarını SQL bilmeden kendi bilgisayarınızda inceleyin; verileri grup
 | [Rainwater Balance](https://github.com/begovicy/rainwater-balance) | Yağmur suyu depolama, içme dışı su talebi ve kuraklık senaryoları |
 | [Circuit Lab](https://github.com/begovicy/circuit-lab) | DC elektronik devre analizi, akım ve güç dengesi, bileşen taraması |
 | [File Twin](https://github.com/begovicy/file-twin) | Dosya silmeden aynı içeriğe sahip dosyaları bulma ve çevrimdışı raporlama |
+| [Caption Workbench](https://github.com/begovicy/caption-workbench) | Çevrimdışı altyazı düzenleme ve erişilebilir medya üretimi |
 
 Her proje için kaynak koduna, örnek verilere, sürümlere ve test sonuçlarına ilgili repodan ulaşabilirsiniz. İngilizce teknik belgeler ana referanstır.
 
