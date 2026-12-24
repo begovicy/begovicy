@@ -1,8 +1,8 @@
-# Begovic
+# BEGOVIC
 
-**Open-source software for science, engineering and everyday use.**
+**Open engineering. Reproducible science. Useful software.**
 
-Building tools that make computation easier to inspect, reproduce and use. The work spans scientific computing, data analysis, robotics, machine learning evaluation and reliable software.
+An independent open-source portfolio from Türkiye, spanning computational science, engineering and tools for everyday life. The aim is to turn rigorous, inspectable methods into software people can actually use.
 
 [Türkçe](README.tr.md) · [Projects](#project-directory) · [Research and results](#research-and-results) · [Releases](#release-and-test-status) · [All repositories](https://github.com/begovicy?tab=repositories)
 
@@ -25,7 +25,24 @@ Building tools that make computation easier to inspect, reproduce and use. The w
   </tr>
 </table>
 
-Both applications run locally. The images are captures of the working software.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/begovicy/file-twin"><img src="https://raw.githubusercontent.com/begovicy/file-twin/main/docs/desktop-modern.png" alt="File Twin desktop application showing matching files from a generated sample archive" width="100%"></a>
+      <h3><a href="https://github.com/begovicy/file-twin">File Twin</a></h3>
+      A read-only desktop file explorer that identifies matching file contents, provides searchable results and exports reports.
+      <p><a href="https://github.com/begovicy/file-twin/releases/tag/v0.3.0">Windows download</a> · <a href="https://github.com/begovicy/file-twin#command-line-windows-linux-macos">Command line</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/begovicy/caption-workbench"><img src="https://raw.githubusercontent.com/begovicy/caption-workbench/main/docs/workbench.png" alt="Caption Workbench running locally with subtitle timing and editing controls" width="100%"></a>
+      <h3><a href="https://github.com/begovicy/caption-workbench">Caption Workbench</a></h3>
+      Edit and synchronize subtitles with local media, inspect timing and readability, and export SRT or WebVTT without uploading files.
+      <p><a href="https://github.com/begovicy/caption-workbench#start">Get started</a> · <a href="https://github.com/begovicy/caption-workbench/blob/main/docs/mobile.png">Mobile layout</a></p>
+    </td>
+  </tr>
+</table>
+
+All four applications run locally. Images are captures of working software using generated sample inputs.
 
 ## Research and results
 
@@ -85,6 +102,7 @@ The figures use simulated or fabricated data; they are not measurements from dep
 | Project | What it does |
 | :--- | :--- |
 | [File Twin](https://github.com/begovicy/file-twin) | Find matching files without deleting anything; review local HTML or JSON reports. [Desktop application](https://github.com/begovicy/file-twin/blob/main/docs/desktop-modern.png) · [Download](https://github.com/begovicy/file-twin/releases/tag/v0.3.0). |
+| [Caption Workbench](https://github.com/begovicy/caption-workbench) | Edit captions, synchronize media and review subtitle timing offline. |
 
 ### Software engineering
 
@@ -114,6 +132,7 @@ Source, examples, release history and automated test workflows are public. Follo
 | [rainwater-balance](https://github.com/begovicy/rainwater-balance) | [Versions](https://github.com/begovicy/rainwater-balance/releases) | [Runs](https://github.com/begovicy/rainwater-balance/actions) |
 | [circuit-lab](https://github.com/begovicy/circuit-lab) | [Versions](https://github.com/begovicy/circuit-lab/releases) | [Runs](https://github.com/begovicy/circuit-lab/actions) |
 | [file-twin](https://github.com/begovicy/file-twin) | [Versions](https://github.com/begovicy/file-twin/releases) | [Runs](https://github.com/begovicy/file-twin/actions) |
+| [caption-workbench](https://github.com/begovicy/caption-workbench) | [Versions](https://github.com/begovicy/caption-workbench/releases) | [Runs](https://github.com/begovicy/caption-workbench/actions) |
 
 ## Collaboration
 
@@ -125,6 +144,6 @@ Open to reproducible research, technical feedback and scoped collaborations with
 
 Publish working source, documented methods and examples that others can run. Keep limitations visible, use reproducible numerical experiments where possible, and welcome bug reports with minimal reproducible inputs.
 
-All fourteen software projects are MIT-licensed. Current versions are early-stage software and research prototypes; independent reviews and deployment-specific validation remain necessary.
+All fifteen software projects are MIT-licensed. Current versions are early-stage software and research prototypes; independent reviews and deployment-specific validation remain necessary.
 
 [Profile source and media tools](https://github.com/begovicy/begovicy) · [MIT license](LICENSE)
