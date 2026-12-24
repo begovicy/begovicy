@@ -59,6 +59,12 @@ The figures use simulated or fabricated data; they are not measurements from dep
 | [Genesis Survival](https://github.com/begovicy/genesis-survival) | Estimate survival curves and restricted mean survival time from right-censored data. Research use only. |
 | [Planar Estimation](https://github.com/begovicy/planar-estimation) | Estimate state from irregular, noisy position observations and export uncertainty. |
 
+### Water and environmental engineering
+
+| Project | What it does |
+| :--- | :--- |
+| [Rainwater Balance](https://github.com/begovicy/rainwater-balance) | Compare non-potable water storage options against daily rainfall, demand and stress scenarios. [Computed example](https://github.com/begovicy/rainwater-balance/blob/main/docs/capacity.svg). |
+
 ### Data and research infrastructure
 
 | Project | What it does |
@@ -94,6 +100,8 @@ Source, examples, release history and automated test workflows are public. Follo
 | [signalprobe](https://github.com/begovicy/signalprobe) | [Versions](https://github.com/begovicy/signalprobe/releases) | [Runs](https://github.com/begovicy/signalprobe/actions) |
 | [envshape](https://github.com/begovicy/envshape) | [Versions](https://github.com/begovicy/envshape/releases) | [Runs](https://github.com/begovicy/envshape/actions) |
 
+| [rainwater-balance](https://github.com/begovicy/rainwater-balance) | [Versions](https://github.com/begovicy/rainwater-balance/releases) | [Runs](https://github.com/begovicy/rainwater-balance/actions) |
+
 ## Collaboration
 
 Open to reproducible research, technical feedback and scoped collaborations with developers, students and research groups in Türkiye and internationally. Contributions in English and Turkish are welcome.
@@ -104,6 +112,6 @@ Open to reproducible research, technical feedback and scoped collaborations with
 
 Publish working source, documented methods and examples that others can run. Keep limitations visible, use reproducible numerical experiments where possible, and welcome bug reports with minimal reproducible inputs.
 
-All eleven software projects are MIT-licensed. Current versions are early-stage software and research prototypes; independent reviews and deployment-specific validation remain necessary.
+All twelve software projects are MIT-licensed. Current versions are early-stage software and research prototypes; independent reviews and deployment-specific validation remain necessary.
 
 [Profile source and media tools](https://github.com/begovicy/begovicy) · [MIT license](LICENSE)
