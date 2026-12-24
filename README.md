@@ -50,7 +50,7 @@ A Turkish-language offline household ledger for income, bills, installment plans
 
 [![Actual Belge browser workflow: assemble, reorder, rotate and duplicate PDF pages](https://raw.githubusercontent.com/begovicy/belge/main/docs/demo.gif)](https://github.com/begovicy/belge)
 
-Visual PDF page assembly with real rendered previews, Turkish interface and local export. [Download and setup](https://github.com/begovicy/belge/releases/tag/v0.1.0) · [Video](https://github.com/begovicy/belge/blob/main/docs/demo.mp4)
+Visual PDF assembly with light/dark themes, adjustable thumbnails, ordered page ranges, keyboard navigation and local export. [Download and setup](https://github.com/begovicy/belge/releases/tag/v0.2.0) · [Video](https://github.com/begovicy/belge/blob/main/docs/demo.mp4)
 
 All six applications run locally. Images are captures of working software using generated sample inputs.
 
