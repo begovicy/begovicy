@@ -9,7 +9,7 @@ Independent open-source work from Türkiye, with a focus on scientific computing
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/begovicy/fieldwork"><img src="https://raw.githubusercontent.com/begovicy/fieldwork/main/docs/explorer.png" alt="Fieldwork running a real local SQL analysis" width="100%"></a>
+      <a href="https://github.com/begovicy/fieldwork"><img src="https://raw.githubusercontent.com/begovicy/fieldwork/main/docs/explorer-demo.gif" alt="Fieldwork running a real local SQL analysis" width="100%"></a>
       <h3><a href="https://github.com/begovicy/fieldwork">Fieldwork</a></h3>
       Explore CSV files visually without SQL, filter and summarize records, create charts, download results, or build reproducible analyses. Runs entirely on your computer.
       <p><a href="https://github.com/begovicy/fieldwork#start">Get started</a> · <a href="https://github.com/begovicy/fieldwork/blob/main/examples/community-energy.zip">Example analysis</a></p>
@@ -42,17 +42,23 @@ Independent open-source work from Türkiye, with a focus on scientific computing
 
 ### [Hane — everyday budgeting in Türkiye](https://github.com/begovicy/hane)
 
-[![Hane, running with fabricated Turkish household budget data](https://raw.githubusercontent.com/begovicy/hane/main/docs/hane-dashboard.png)](https://github.com/begovicy/hane)
+[![Hane, running with fabricated Turkish household budget data](https://raw.githubusercontent.com/begovicy/hane/main/docs/cashflow-demo.gif)](https://github.com/begovicy/hane)
 
-A Turkish-language offline household ledger for income, bills, installment plans, recurring payments and upcoming expenses. Open locally, no registration or bank connection required. [Download](https://github.com/begovicy/hane/releases/tag/v0.4.0) · [Mobile layout](https://github.com/begovicy/hane/blob/main/docs/hane-mobile.png)
+A Turkish-language offline household ledger for income, bills, installment plans, recurring payments and upcoming expenses. Open locally, no registration or bank connection required. [Download](https://github.com/begovicy/hane/releases/tag/v0.5.0) · [Mobile layout](https://github.com/begovicy/hane/blob/main/docs/hane-mobile.png)
 
 ### [Belge — local PDF workspace](https://github.com/begovicy/belge)
 
 [![Actual Belge browser workflow: assemble, reorder, rotate and duplicate PDF pages](https://raw.githubusercontent.com/begovicy/belge/main/docs/demo.gif)](https://github.com/begovicy/belge)
 
-Visual PDF assembly with light/dark themes, adjustable thumbnails, ordered page ranges, keyboard navigation and local export. [Download and setup](https://github.com/begovicy/belge/releases/tag/v0.3.0) · [Video](https://github.com/begovicy/belge/blob/main/docs/demo.mp4)
+Visual PDF assembly with light/dark themes, adjustable thumbnails, ordered page ranges, keyboard navigation and local export. [Download and setup](https://github.com/begovicy/belge/releases/tag/v0.4.0) · [Video](https://github.com/begovicy/belge/blob/main/docs/demo.mp4)
 
-All six applications run locally. Images are captures of working software using generated sample inputs.
+### [Stok Atölye — local inventory planning](https://github.com/begovicy/stok-atolye)
+
+[![Actual inventory movements, stock thresholds and replenishment planning](https://raw.githubusercontent.com/begovicy/stok-atolye/main/docs/demo.gif)](https://github.com/begovicy/stok-atolye)
+
+Turkish local-first inventory workbench with validated movement history, reorder targets and portable backups. [Video](https://github.com/begovicy/stok-atolye/blob/main/docs/demo.mp4) · [Source and instructions](https://github.com/begovicy/stok-atolye)
+
+All seven applications run locally. The walkthroughs are assembled from real browser or simulation captures using generated sample inputs; they do not represent deployed customer data.
 
 ## Research and results
 
@@ -130,6 +136,7 @@ These are local, idealized numerical experiments, not measurements from deployed
 | [Caption Workbench](https://github.com/begovicy/caption-workbench) | Edit captions, synchronize media and publish captioned MP4 offline. |
 | [Hane](https://github.com/begovicy/hane) | Turkish household budgeting, recurring bills, installment schedules and payment outlook. |
 | [Belge](https://github.com/begovicy/belge) | Local Turkish PDF page organizer and export. |
+| [Stok Atölye](https://github.com/begovicy/stok-atolye) | Local inventory, stock movements and replenishment planning. |
 
 ### Software engineering
 
@@ -162,6 +169,7 @@ Public release history, source and automated test runs. Some cross-platform chec
 | [caption-workbench](https://github.com/begovicy/caption-workbench) | [Versions](https://github.com/begovicy/caption-workbench/releases) | [Runs](https://github.com/begovicy/caption-workbench/actions) |
 | [hane](https://github.com/begovicy/hane) | [Versions](https://github.com/begovicy/hane/releases) | [Runs](https://github.com/begovicy/hane/actions) |
 | [belge](https://github.com/begovicy/belge) | [Versions](https://github.com/begovicy/belge/releases) | [Runs](https://github.com/begovicy/belge/actions) |
+| [stok-atolye](https://github.com/begovicy/stok-atolye) | [Versions](https://github.com/begovicy/stok-atolye/releases) | CI not yet configured |
 
 ## Collaboration
 
@@ -173,6 +181,6 @@ Open to reproducible research, technical feedback and scoped collaborations with
 
 Publish working source, documented methods and examples that others can run. Keep limitations visible, use reproducible numerical experiments where possible, and welcome bug reports with minimal reproducible inputs.
 
-All seventeen software projects are MIT-licensed. Current versions are early-stage software and research prototypes; independent reviews and deployment-specific validation remain necessary.
+All eighteen software projects are MIT-licensed. Current versions are early-stage software and research prototypes; independent reviews and deployment-specific validation remain necessary.
 
 [Profile source and media tools](https://github.com/begovicy/begovicy) · [MIT license](LICENSE)
