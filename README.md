@@ -26,6 +26,6 @@ Independent work on scientific computing and reliable software.
 | [Signalprobe](https://github.com/begovicy/signalprobe) | HTTP availability observations and error budgets |
 | [Envshape](https://github.com/begovicy/envshape) | Environment configuration validation |
 
-All projects are MIT-licensed. Current versions are research prototypes, with local tests and documented limitations. Independent validation and security review are outstanding.
+All projects and the media-generation code in this profile are [MIT-licensed](LICENSE). Current versions are research prototypes, with local tests and documented limitations. Independent validation and security review are outstanding.
 
 [All repositories](https://github.com/begovicy?tab=repositories)
