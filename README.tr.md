@@ -10,9 +10,9 @@ Türkiye'deki ve dünyadaki geliştiricilerin, araştırmacıların ve öğrenci
 
 ### [Fieldwork](https://github.com/begovicy/fieldwork)
 
-[![Fieldwork çalışan uygulama görüntüsü](https://raw.githubusercontent.com/begovicy/fieldwork/main/docs/workspace.png)](https://github.com/begovicy/fieldwork)
+[![Fieldwork çalışan uygulama görüntüsü](https://raw.githubusercontent.com/begovicy/fieldwork/main/docs/explorer.png)](https://github.com/begovicy/fieldwork)
 
-CSV dosyalarını kendi bilgisayarınızda analiz edin, farklı veri kümelerini birleştirin, veri kalitesini inceleyin ve doğrulanabilir sonuç paketleri paylaşın. Harici bir veri analiz hizmetine yükleme gerekmez.
+CSV dosyalarını SQL bilmeden kendi bilgisayarınızda inceleyin; verileri gruplayın, filtreleyin, grafik oluşturun ve sonuçları CSV olarak indirin. Gelişmiş analizlerde SQL kullanın ve tekrarlanabilir sonuç paketleri paylaşın. Harici bir veri analiz hizmetine yükleme gerekmez.
 
 [Kurulum ve kullanım](https://github.com/begovicy/fieldwork#start) · [Örnek analiz](https://github.com/begovicy/fieldwork/blob/main/examples/community-energy.zip)
 
