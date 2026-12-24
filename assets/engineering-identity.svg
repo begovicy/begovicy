@@ -1,64 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 336" width="1200" height="336" role="img" aria-labelledby="title description">
-<title id="title">BEGOVIC — Open engineering</title><desc id="description">Independent open-source portfolio. The engineering drawing shows a normalized elliptical two-body orbit with eccentricity 0.45, sampled at twelve equal mean-anomaly intervals. Illustrative analytical calculation, not measured spacecraft data.</desc>
-<defs><clipPath id="frame"><rect width="1200" height="336" rx="12"/></clipPath></defs>
-<g clip-path="url(#frame)">
-<rect width="1200" height="336" fill="#101820"/>
-<g stroke="#283540" stroke-width="1" opacity=".8">
-<path d="M680 0V336"/>
-<path d="M720 0V336"/>
-<path d="M760 0V336"/>
-<path d="M800 0V336"/>
-<path d="M840 0V336"/>
-<path d="M880 0V336"/>
-<path d="M920 0V336"/>
-<path d="M960 0V336"/>
-<path d="M1000 0V336"/>
-<path d="M1040 0V336"/>
-<path d="M1080 0V336"/>
-<path d="M1120 0V336"/>
-<path d="M1160 0V336"/>
-<path d="M1200 0V336"/>
-<path d="M1240 0V336"/>
-<path d="M680 8H1200"/>
-<path d="M680 48H1200"/>
-<path d="M680 88H1200"/>
-<path d="M680 128H1200"/>
-<path d="M680 168H1200"/>
-<path d="M680 208H1200"/>
-<path d="M680 248H1200"/>
-<path d="M680 288H1200"/>
-<path d="M680 328H1200"/>
-</g>
-<path d="M680 0V336" stroke="#354550"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">BEGOVIC — Open systems engineering</title><desc id="desc">Actual computed Earth-Moon halo orbit projection and shooting convergence from ORBITLAB; idealized model, not flight data.</desc>
+<rect width="1200" height="360" rx="8" fill="#0b1118"/>
+<rect x="1" y="1" width="1198" height="358" rx="7" fill="none" stroke="#394651"/>
+<rect x="1" y="1" width="1198" height="4" fill="#83dfce"/>
 <g font-family="Arial,Helvetica,sans-serif">
-<text x="44" y="51" fill="#91c8c2" font-size="13" font-weight="bold" letter-spacing="3">INDEPENDENT OPEN SOURCE / TÜRKİYE</text>
-<text x="39" y="148" fill="#f1f5f7" font-size="84" font-weight="bold" letter-spacing="-3">BEGOVIC</text>
-<path d="M44 174H606" stroke="#42535e"/>
-<text x="44" y="212" fill="#e3e9ec" font-size="25">Engineering that people can use.</text>
-<text x="44" y="244" fill="#a8b9c5" font-size="17">Science · Software · Research infrastructure</text>
-<text x="44" y="298" fill="#91c8c2" font-size="12" letter-spacing="1.2">WORKING SOURCE  /  REPRODUCIBLE RESULTS  /  OPEN ACCESS</text>
-<g transform="translate(0 12)">
-<path d="M720 152H1180M948 10V294" stroke="#52636d" stroke-dasharray="4 6"/>
-<ellipse cx="948" cy="152" rx="186" ry="166.103" fill="#13272b" fill-opacity=".36" stroke="#84c5bc" stroke-width="1.8"/>
-<circle cx="1134.00" cy="152.00" r="3.4" fill="#a4d7d1"/>
-<circle cx="1068.43" cy="278.59" r="3.4" fill="#a4d7d1"/>
-<circle cx="961.91" cy="317.64" r="3.4" fill="#a4d7d1"/>
-<circle cx="873.47" cy="304.18" r="3.4" fill="#a4d7d1"/>
-<circle cx="811.00" cy="264.35" r="3.4" fill="#a4d7d1"/>
-<circle cx="774.16" cy="211.07" r="3.4" fill="#a4d7d1"/>
-<circle cx="762.00" cy="152.00" r="3.4" fill="#a4d7d1"/>
-<circle cx="774.16" cy="92.93" r="3.4" fill="#a4d7d1"/>
-<circle cx="811.00" cy="39.65" r="3.4" fill="#a4d7d1"/>
-<circle cx="1022.53" cy="-0.18" r="3.4" fill="#a4d7d1"/>
-<circle cx="934.09" cy="-13.64" r="3.4" fill="#a4d7d1"/>
-<circle cx="1068.43" cy="25.41" r="3.4" fill="#a4d7d1"/>
-<circle cx="1031.7" cy="152" r="5" fill="#e7b77a"/>
-<path d="M1031.7 143V161M1022.7 152H1040.7" stroke="#e7b77a"/>
-<path d="M1031.7 152L1055.7 119H1114.7" fill="none" stroke="#c4a681"/>
-<text x="1058.7" y="113" font-size="11" fill="#e7b77a">FOCUS</text>
-</g>
-<rect x="704" y="10" width="224" height="27" rx="4" fill="#101820" fill-opacity=".92"/>
-<text x="714" y="28" font-size="12" font-weight="bold" fill="#b7cbd2" letter-spacing="1">01 / ORBITAL MECHANICS</text>
-<rect x="704" y="304" width="472" height="23" rx="4" fill="#101820"/>
-<text x="714" y="320" font-size="11" fill="#b7cbd2">Analytical ellipse · e = 0.45 · Equal-time samples · Normalized units</text>
-</g></g></svg>
+<text x="38" y="41" font-size="12" letter-spacing="3" fill="#83dfce">INDEPENDENT ENGINEERING / TURKIYE</text>
+<text x="34" y="119" font-size="79" font-weight="800" letter-spacing="-5" fill="#f0f4f7">BEGOVIC</text>
+<text x="39" y="165" font-size="26" font-weight="600" fill="#dce5eb">Open systems. Measurable results.</text>
+<text x="39" y="199" font-size="16" fill="#9fb3c0">Scientific computing / optimization / trustworthy software</text>
+<path d="M39 226H603 M626 20V303 M39 304H1161" stroke="#394651"/>
+<text x="39" y="251" font-size="11" letter-spacing="1.2" fill="#9fb3c0">RESEARCH PROTOTYPES</text>
+<text x="39" y="275" font-size="17" fill="#e0e9ed">Methods, tests, raw data and reproduction.</text>
+<text x="645" y="41" font-size="12" letter-spacing="2" fill="#83dfce">01 / ORBITLAB — CR3BP</text>
+<g stroke="#283641" stroke-width=".6"><path d="M645 68V286"/><path d="M673 68V286"/><path d="M701 68V286"/><path d="M729 68V286"/><path d="M757 68V286"/><path d="M785 68V286"/><path d="M813 68V286"/><path d="M841 68V286"/><path d="M869 68V286"/><path d="M897 68V286"/><path d="M925 68V286"/><path d="M953 68V286"/><path d="M981 68V286"/><path d="M1009 68V286"/><path d="M1037 68V286"/><path d="M1065 68V286"/><path d="M1093 68V286"/><path d="M1121 68V286"/><path d="M1149 68V286"/><path d="M1177 68V286"/><path d="M645 68H1190"/><path d="M645 96H1190"/><path d="M645 124H1190"/><path d="M645 152H1190"/><path d="M645 180H1190"/><path d="M645 208H1190"/><path d="M645 236H1190"/><path d="M645 264H1190"/></g>
+<path d="M851.38 171.00 L851.50 165.93 L851.87 160.86 L852.49 155.83 L853.35 150.83 L854.45 145.87 L855.80 140.98 L857.38 136.16 L859.19 131.42 L861.23 126.78 L863.50 122.24 L865.98 117.81 L868.68 113.52 L871.58 109.36 L874.68 105.35 L877.97 101.49 L881.44 97.80 L885.10 94.29 L888.91 90.95 L892.89 87.81 L897.01 84.87 L901.27 82.13 L905.66 79.60 L910.16 77.29 L914.78 75.20 L919.48 73.34 L924.28 71.71 L929.14 70.32 L934.07 69.17 L939.05 68.26 L944.06 67.59 L949.10 67.17 L954.15 67.00 L959.21 67.07 L964.26 67.39 L969.28 67.96 L974.27 68.77 L979.21 69.83 L984.10 71.12 L988.92 72.65 L993.65 74.42 L998.30 76.41 L1002.84 78.63 L1007.27 81.07 L1011.57 83.72 L1015.74 86.58 L1019.76 89.64 L1023.63 92.90 L1027.34 96.34 L1030.88 99.96 L1034.23 103.75 L1037.40 107.70 L1040.37 111.80 L1043.14 116.05 L1045.70 120.43 L1048.04 124.93 L1050.16 129.55 L1052.06 134.28 L1053.72 139.10 L1055.15 144.01 L1056.34 149.01 L1057.28 154.08 L1057.98 159.26 L1058.43 164.59 L1058.62 171.00 L1058.43 177.41 L1057.98 182.74 L1057.28 187.92 L1056.34 192.99 L1055.15 197.99 L1053.72 202.90 L1052.06 207.72 L1050.16 212.45 L1048.04 217.07 L1045.70 221.57 L1043.14 225.95 L1040.37 230.20 L1037.40 234.30 L1034.23 238.25 L1030.88 242.04 L1027.34 245.66 L1023.63 249.10 L1019.76 252.36 L1015.74 255.42 L1011.57 258.28 L1007.27 260.93 L1002.84 263.37 L998.30 265.59 L993.65 267.58 L988.92 269.35 L984.10 270.88 L979.21 272.17 L974.27 273.23 L969.28 274.04 L964.26 274.61 L959.21 274.93 L954.15 275.00 L949.10 274.83 L944.06 274.41 L939.05 273.74 L934.07 272.83 L929.14 271.68 L924.28 270.29 L919.48 268.66 L914.78 266.80 L910.16 264.71 L905.66 262.40 L901.27 259.87 L897.01 257.13 L892.89 254.19 L888.91 251.05 L885.10 247.71 L881.44 244.20 L877.97 240.51 L874.68 236.65 L871.58 232.64 L868.68 228.48 L865.98 224.19 L863.50 219.76 L861.23 215.22 L859.19 210.58 L857.38 205.84 L855.80 201.02 L854.45 196.13 L853.35 191.17 L852.49 186.17 L851.87 181.14 L851.50 176.07 L851.38 171.00" fill="none" stroke="#83dfce" stroke-width="2.2"/>
+<circle cx="851.38" cy="171.00" r="5" fill="#f1bf7d"/>
+<path d="M685.00 160.00 L720.00 174.77 L755.00 201.38 L790.00 254.00" fill="none" stroke="#f1bf7d" stroke-width="1.5"/><circle cx="685" cy="160.00" r="3.5" fill="#f1bf7d"/><circle cx="720" cy="174.77" r="3.5" fill="#f1bf7d"/><circle cx="755" cy="201.38" r="3.5" fill="#f1bf7d"/><circle cx="790" cy="254.00" r="3.5" fill="#f1bf7d"/>
+<text x="655" y="139" fill="#c4d1da" font-size="11">LOG RESIDUAL</text>
+<text x="655" y="277" fill="#c4d1da" font-size="11">0–3 NEWTON UPDATES</text>
+<text x="945" y="295" fill="#c4d1da" font-size="11">XY / NORMALIZED</text>
+<text x="39" y="335" font-size="12" letter-spacing="1.2" fill="#a5b7c2">SOURCE AVAILABLE / REPRODUCIBLE EXPERIMENTS / OPEN CONTRIBUTIONS</text>
+<text x="1160" y="335" text-anchor="end" font-size="11" fill="#a5b7c2">MODEL DATA, NOT FLIGHT TELEMETRY</text>
+</g></svg>

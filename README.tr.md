@@ -1,67 +1,37 @@
-# BEGOVIC
+<a href="https://github.com/begovicy"><img src="assets/engineering-identity.svg" width="100%" alt="BEGOVIC — Açık sistemler, ölçülebilir sonuçlar"></a>
 
-**Açık mühendislik. Tekrarlanabilir bilim. Gerçek kullanım değeri.**
+Türkiye'den bağımsız açık kaynak mühendislik çalışmaları. Sayısal yöntemler, optimizasyon motorları, tekrarlanabilir araştırma ve gerçek kullanım değeri olan yazılımlar.
 
-Türkiye'deki ve dünyadaki geliştiricilerin, araştırmacıların ve öğrencilerin kullanabileceği, inceleyebileceği ve geliştirebileceği yazılımlar.
+[English](README.md) · [Tüm projeler](docs/projects.md) · [Katkı rehberi](CONTRIBUTING.md)
 
-[English](README.md) · [Projeler](#projeler) · [Katkıda bulunma](#katkıda-bulunma)
+## Öne çıkan araştırma
 
-## Öne çıkan uygulamalar
+### ORBITLAB — Yörünge dinamiği ve diferansiyel düzeltme
 
-### [Fieldwork](https://github.com/begovicy/fieldwork)
+[![Hesaplanan yörünge ve sayısal yakınsama](https://raw.githubusercontent.com/begovicy/orbitlab/eb7848f17f0b71761ede5ee41213850f7e36d49e/docs/shooting.gif)](https://github.com/begovicy/orbitlab/blob/eb7848f17f0b71761ede5ee41213850f7e36d49e/docs/shooting.md)
 
-[![Fieldwork çalışan uygulama görüntüsü](https://raw.githubusercontent.com/begovicy/fieldwork/main/docs/explorer.png)](https://github.com/begovicy/fieldwork)
+Dünya-Ay kısıtlı üç cisim modelinde, bilinen bir katalog yörüngesinin değiştirilmiş başlangıç koşulları analitik durum geçiş matrisiyle düzeltiliyor. Ayrı bir DOP853 ve HYBR uygulamasıyla sayısal karşılaştırma yapılıyor.
 
-CSV dosyalarını SQL bilmeden kendi bilgisayarınızda inceleyin; verileri gruplayın, filtreleyin, grafik oluşturun ve sonuçları CSV olarak indirin. Gelişmiş analizlerde SQL kullanın ve tekrarlanabilir sonuç paketleri paylaşın. Harici bir veri analiz hizmetine yükleme gerekmez.
+| Ölçülen sonuç | Değer |
+| :--- | ---: |
+| İlk tam periyot konum kapanma hatası | 3,36 × 10⁻² LU |
+| Düzeltme sonrası konum kapanma hatası | 8,51 × 10⁻¹¹ LU |
+| Newton güncellemesi | 3 |
+| Kayıtlı sürümde yerel test | 44 başarılı |
 
-[Kurulum ve kullanım](https://github.com/begovicy/fieldwork#start) · [Örnek analiz](https://github.com/begovicy/fieldwork/blob/main/examples/community-energy.zip)
+Bu deney, idealize edilmiş matematiksel modeldeki yakınsamayı gösterir. Gerçek uzay aracı ölçümü veya operasyonel uçuş doğruluğu değildir.
 
-### [Orbitlab](https://github.com/begovicy/orbitlab)
+[Kaynak kod](https://github.com/begovicy/orbitlab) · [Yöntem ve sınırlamalar](https://github.com/begovicy/orbitlab/blob/eb7848f17f0b71761ede5ee41213850f7e36d49e/docs/shooting.md) · [Ham sonuçlar](https://github.com/begovicy/orbitlab/blob/eb7848f17f0b71761ede5ee41213850f7e36d49e/benchmarks/shooting-verification.json)
 
-[![Orbitlab çalışan yörünge simülasyonu](https://raw.githubusercontent.com/begovicy/orbitlab/main/assets/workbench.png)](https://github.com/begovicy/orbitlab)
+## Araştırma alanları
 
-İdealize edilmiş iki cisim yörünge dinamiğini inceleyin. Sayısal integrasyon yöntemlerini analitik Kepler çözümüyle karşılaştırın; konum hatasını, enerji ve açısal momentum değişimini gözlemleyin.
+- **Fiziksel sistemler:** [Orbitlab](https://github.com/begovicy/orbitlab), [Planar Estimation](https://github.com/begovicy/planar-estimation), [Prometheus Thermal](https://github.com/begovicy/prometheus-thermal), [Circuit Lab](https://github.com/begovicy/circuit-lab).
+- **Veri ve araştırma altyapısı:** [Evaldelta](https://github.com/begovicy/evaldelta), [Meridian](https://github.com/begovicy/meridian-lab), [Reprostamp](https://github.com/begovicy/reprostamp), [Fieldwork](https://github.com/begovicy/fieldwork), [Genesis Survival](https://github.com/begovicy/genesis-survival).
+- **Güvenilirlik ve performans:** [Frameaudit](https://github.com/begovicy/frameaudit), [Signalprobe](https://github.com/begovicy/signalprobe), [Envshape](https://github.com/begovicy/envshape).
+- **Kaynak planlama ve yerel yazılımlar:** [Vardiya](https://github.com/begovicy/vardiya), [Rainwater Balance](https://github.com/begovicy/rainwater-balance), [Hane](https://github.com/begovicy/hane), [Stok Atölye](https://github.com/begovicy/stok-atolye), [Belge](https://github.com/begovicy/belge), [File Twin](https://github.com/begovicy/file-twin), [Caption Workbench](https://github.com/begovicy/caption-workbench).
 
-[Kurulum ve kullanım](https://github.com/begovicy/orbitlab#interactive-browser-workbench) · [Doğrulama](https://github.com/begovicy/orbitlab/blob/main/docs/validation.md)
+## Çalışma ilkeleri
 
-### [File Twin](https://github.com/begovicy/file-twin)
+Açık kaynak kod, doğrulanabilir sonuçlar, yeniden üretilebilir deneyler, açık sınırlamalar ve gerçek kullanıcı ihtiyaçları. Yerel test sonuçları bağımsız dış inceleme veya güvenlik sertifikası yerine geçmez. Mevcut yazılımlar erken aşamadadır.
 
-[![File Twin masaüstü uygulaması](https://raw.githubusercontent.com/begovicy/file-twin/main/docs/desktop-modern.png)](https://github.com/begovicy/file-twin)
-
-Dosyalarınızı silmeden aynı içeriğe sahip kopyaları bulun, sonuçları inceleyin ve raporlayın. [Windows sürümünü indir](https://github.com/begovicy/file-twin/releases/tag/v0.3.0).
-
-### [Caption Workbench](https://github.com/begovicy/caption-workbench)
-
-[![Caption Workbench çalışan altyazı düzenleyicisi](https://raw.githubusercontent.com/begovicy/caption-workbench/main/docs/workbench.png)](https://github.com/begovicy/caption-workbench)
-
-Altyazıları yerel medya ile eşleştirin, zamanlamayı düzeltin, okunabilirliği inceleyin ve SRT/WebVTT biçiminde dışa aktarın. Dosya yükleme veya üyelik gerektirmez.
-
-## Projeler
-
-| Proje | Kullanım alanı |
-| --- | --- |
-| [Fieldwork](https://github.com/begovicy/fieldwork) | Yerel veri analizi ve paylaşılabilir analiz paketleri |
-| [Orbitlab](https://github.com/begovicy/orbitlab) | Yörünge dinamiği ve sayısal yöntemler |
-| [Meridian](https://github.com/begovicy/meridian-lab) | Tekrarlanabilir hesaplamalı deneyler |
-| [Planar Estimation](https://github.com/begovicy/planar-estimation) | Gürültülü sensör verilerinden konum ve hız tahmini |
-| [Prometheus Thermal](https://github.com/begovicy/prometheus-thermal) | Katmanlı malzemelerde ısı iletimi modelleme |
-| [Genesis Survival](https://github.com/begovicy/genesis-survival) | Sağkalım analizi araştırma yöntemleri |
-| [Evaldelta](https://github.com/begovicy/evaldelta) | Model karşılaştırmaları ve istatistiksel belirsizlik |
-| [Frameaudit](https://github.com/begovicy/frameaudit) | Grafik performansı ve kare süreleri |
-| [Reprostamp](https://github.com/begovicy/reprostamp) | Dosya bütünlüğü ve SHA-256 manifestleri |
-| [Signalprobe](https://github.com/begovicy/signalprobe) | HTTP servis erişilebilirliği ve gecikme gözlemleri |
-| [Envshape](https://github.com/begovicy/envshape) | Ortam değişkenleri ve yapılandırma doğrulaması |
-| [Rainwater Balance](https://github.com/begovicy/rainwater-balance) | Yağmur suyu depolama, içme dışı su talebi ve kuraklık senaryoları |
-| [Circuit Lab](https://github.com/begovicy/circuit-lab) | DC elektronik devre analizi, akım ve güç dengesi, bileşen taraması |
-| [File Twin](https://github.com/begovicy/file-twin) | Dosya silmeden aynı içeriğe sahip dosyaları bulma ve çevrimdışı raporlama |
-| [Caption Workbench](https://github.com/begovicy/caption-workbench) | Çevrimdışı altyazı düzenleme ve erişilebilir medya üretimi |
-
-Her proje için kaynak koduna, örnek verilere, sürümlere ve test sonuçlarına ilgili repodan ulaşabilirsiniz. İngilizce teknik belgeler ana referanstır.
-
-## Katkıda bulunma
-
-Hata bildirimleri, tekrarlanabilir deneyler, farklı platformlarda testler, Türkçe teknik belge iyileştirmeleri ve gerçek kullanım deneyimleri değerlidir. Bir proje hakkında öneriniz varsa ilgili repoda bir issue açabilirsiniz. Hassas veri veya güvenlik açığı detaylarını herkese açık issue'larda paylaşmayın.
-
-[Katkı rehberi (EN)](CONTRIBUTING.md) · [Tüm repolar](https://github.com/begovicy?tab=repositories)
-
-Tüm yazılım projeleri MIT lisanslıdır. Mevcut sürümler erken aşamadaki yazılım ve araştırma prototipleridir. Bağımsız doğrulama, klinik geçerlilik veya kritik sistem sertifikasyonu iddia edilmemektedir. Bilimsel örnekler sentetik veya idealize edilmiş verilerden oluşur.
+[Proje dizini ve test bağlantıları](docs/projects.md) · [Görselin üretim yöntemi](docs/profile-design.md)
