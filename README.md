@@ -4,6 +4,9 @@ Independent work on scientific computing and reliable software.
 
 ## Selected work
 
+**[Fieldwork](https://github.com/begovicy/fieldwork)** — a local data workspace for CSV analysis, saved queries and shareable, reproducible result bundles. [Application screenshot](https://github.com/begovicy/fieldwork/blob/main/docs/workspace.png) / [Example analysis](https://github.com/begovicy/fieldwork/blob/main/examples/community-energy.zip).
+
+
 **[Orbitlab](https://github.com/begovicy/orbitlab)** — numerical orbital dynamics, with an analytical Kepler reference and a local browser interface.
 
 [![Orbitlab running a numerical experiment](https://raw.githubusercontent.com/begovicy/orbitlab/main/assets/workbench.png)](https://github.com/begovicy/orbitlab#interactive-browser-workbench)
