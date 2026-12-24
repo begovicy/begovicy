@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 336" width="1200" height="336" role="img" aria-labelledby="title description">
+<title id="title">BEGOVIC — Open engineering</title><desc id="description">Independent open-source portfolio. The engineering drawing shows a normalized elliptical two-body orbit with eccentricity 0.45, sampled at twelve equal mean-anomaly intervals. Illustrative analytical calculation, not measured spacecraft data.</desc>
+<defs><clipPath id="frame"><rect width="1200" height="336" rx="12"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="336" fill="#101820"/>
+<g stroke="#283540" stroke-width="1" opacity=".8">
+<path d="M680 0V336"/>
+<path d="M720 0V336"/>
+<path d="M760 0V336"/>
+<path d="M800 0V336"/>
+<path d="M840 0V336"/>
+<path d="M880 0V336"/>
+<path d="M920 0V336"/>
+<path d="M960 0V336"/>
+<path d="M1000 0V336"/>
+<path d="M1040 0V336"/>
+<path d="M1080 0V336"/>
+<path d="M1120 0V336"/>
+<path d="M1160 0V336"/>
+<path d="M1200 0V336"/>
+<path d="M1240 0V336"/>
+<path d="M680 8H1200"/>
+<path d="M680 48H1200"/>
+<path d="M680 88H1200"/>
+<path d="M680 128H1200"/>
+<path d="M680 168H1200"/>
+<path d="M680 208H1200"/>
+<path d="M680 248H1200"/>
+<path d="M680 288H1200"/>
+<path d="M680 328H1200"/>
+</g>
+<path d="M680 0V336" stroke="#354550"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="44" y="51" fill="#91c8c2" font-size="13" font-weight="bold" letter-spacing="3">INDEPENDENT OPEN SOURCE / TÜRKİYE</text>
+<text x="39" y="148" fill="#f1f5f7" font-size="84" font-weight="bold" letter-spacing="-3">BEGOVIC</text>
+<path d="M44 174H606" stroke="#42535e"/>
+<text x="44" y="212" fill="#e3e9ec" font-size="25">Engineering that people can use.</text>
+<text x="44" y="244" fill="#a8b9c5" font-size="17">Science · Software · Research infrastructure</text>
+<text x="44" y="298" fill="#91c8c2" font-size="12" letter-spacing="1.2">WORKING SOURCE  /  REPRODUCIBLE RESULTS  /  OPEN ACCESS</text>
+<g transform="translate(0 12)">
+<path d="M720 152H1180M948 10V294" stroke="#52636d" stroke-dasharray="4 6"/>
+<ellipse cx="948" cy="152" rx="186" ry="166.103" fill="#13272b" fill-opacity=".36" stroke="#84c5bc" stroke-width="1.8"/>
+<circle cx="762.00" cy="152.00" r="3.4" fill="#a4d7d1"/>
+<circle cx="827.57" cy="278.59" r="3.4" fill="#a4d7d1"/>
+<circle cx="934.09" cy="317.64" r="3.4" fill="#a4d7d1"/>
+<circle cx="1022.53" cy="304.18" r="3.4" fill="#a4d7d1"/>
+<circle cx="1085.00" cy="264.35" r="3.4" fill="#a4d7d1"/>
+<circle cx="1121.84" cy="211.07" r="3.4" fill="#a4d7d1"/>
+<circle cx="1134.00" cy="152.00" r="3.4" fill="#a4d7d1"/>
+<circle cx="1121.84" cy="92.93" r="3.4" fill="#a4d7d1"/>
+<circle cx="1085.00" cy="39.65" r="3.4" fill="#a4d7d1"/>
+<circle cx="1022.53" cy="-0.18" r="3.4" fill="#a4d7d1"/>
+<circle cx="934.09" cy="-13.64" r="3.4" fill="#a4d7d1"/>
+<circle cx="827.57" cy="25.41" r="3.4" fill="#a4d7d1"/>
+<circle cx="1031.7" cy="152" r="5" fill="#e7b77a"/>
+<path d="M1031.7 143V161M1022.7 152H1040.7" stroke="#e7b77a"/>
+<path d="M1031.7 152L1055.7 119H1114.7" fill="none" stroke="#c4a681"/>
+<text x="1058.7" y="113" font-size="11" fill="#e7b77a">FOCUS</text>
+</g>
+<rect x="704" y="10" width="224" height="27" rx="4" fill="#101820" fill-opacity=".92"/>
+<text x="714" y="28" font-size="12" font-weight="bold" fill="#b7cbd2" letter-spacing="1">01 / ORBITAL MECHANICS</text>
+<rect x="704" y="304" width="472" height="23" rx="4" fill="#101820"/>
+<text x="714" y="320" font-size="11" fill="#b7cbd2">Analytical ellipse · e = 0.45 · Equal-time samples · Normalized units</text>
+</g></g></svg>
