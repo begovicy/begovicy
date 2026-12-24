@@ -26,13 +26,13 @@ Independent open-source work from Türkiye, with a focus on scientific computing
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/begovicy/file-twin"><img src="https://raw.githubusercontent.com/begovicy/file-twin/main/docs/desktop-modern.png" alt="File Twin desktop application showing matching files from a generated sample archive" width="100%"></a>
+      <a href="https://github.com/begovicy/file-twin"><img src="https://raw.githubusercontent.com/begovicy/file-twin/main/docs/desktop-review.png" alt="File Twin desktop application showing matching files from a generated sample archive" width="100%"></a>
       <h3><a href="https://github.com/begovicy/file-twin">File Twin</a></h3>
       A read-only desktop file explorer that identifies matching file contents, provides searchable results and exports reports.
-      <p><a href="https://github.com/begovicy/file-twin/releases/tag/v0.3.0">Windows download</a> · <a href="https://github.com/begovicy/file-twin#command-line-windows-linux-macos">Command line</a></p>
+      <p><a href="https://github.com/begovicy/file-twin/releases/tag/v0.5.0">Windows download</a> · <a href="https://github.com/begovicy/file-twin#command-line-windows-linux-macos">Command line</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/begovicy/caption-workbench"><img src="https://raw.githubusercontent.com/begovicy/caption-workbench/main/docs/workbench.png" alt="Caption Workbench running locally with subtitle timing and editing controls" width="100%"></a>
+      <a href="https://github.com/begovicy/caption-workbench"><img src="https://raw.githubusercontent.com/begovicy/caption-workbench/main/docs/studio-demo.gif" alt="Caption Workbench running locally with subtitle timing and editing controls" width="100%"></a>
       <h3><a href="https://github.com/begovicy/caption-workbench">Caption Workbench</a></h3>
       Edit and synchronize subtitles with local media, inspect timing and readability, and export SRT or WebVTT without uploading files.
       <p><a href="https://github.com/begovicy/caption-workbench#start">Get started</a> · <a href="https://github.com/begovicy/caption-workbench/blob/main/docs/mobile.png">Mobile layout</a></p>
@@ -42,11 +42,17 @@ Independent open-source work from Türkiye, with a focus on scientific computing
 
 ### [Hane — everyday budgeting in Türkiye](https://github.com/begovicy/hane)
 
-[![Hane, running with fabricated Turkish household budget data](https://raw.githubusercontent.com/begovicy/hane/main/docs/hane-desktop.png)](https://github.com/begovicy/hane)
+[![Hane, running with fabricated Turkish household budget data](https://raw.githubusercontent.com/begovicy/hane/main/docs/hane-dashboard.png)](https://github.com/begovicy/hane)
 
-A Turkish-language offline household ledger for income, bills, installment plans, recurring payments and upcoming expenses. Open locally, no registration or bank connection required. [Download](https://github.com/begovicy/hane/releases/tag/v0.1.0) · [Mobile layout](https://github.com/begovicy/hane/blob/main/docs/hane-mobile.png)
+A Turkish-language offline household ledger for income, bills, installment plans, recurring payments and upcoming expenses. Open locally, no registration or bank connection required. [Download](https://github.com/begovicy/hane/releases/tag/v0.4.0) · [Mobile layout](https://github.com/begovicy/hane/blob/main/docs/hane-mobile.png)
 
-All five applications run locally. Images are captures of working software using generated sample inputs.
+### [Belge — local PDF workspace](https://github.com/begovicy/belge)
+
+[![Actual Belge browser workflow: assemble, reorder, rotate and duplicate PDF pages](https://raw.githubusercontent.com/begovicy/belge/main/docs/demo.gif)](https://github.com/begovicy/belge)
+
+Visual PDF page assembly with real rendered previews, Turkish interface and local export. [Download and setup](https://github.com/begovicy/belge/releases/tag/v0.1.0) · [Video](https://github.com/begovicy/belge/blob/main/docs/demo.mp4)
+
+All six applications run locally. Images are captures of working software using generated sample inputs.
 
 ## Research and results
 
@@ -120,9 +126,10 @@ These are local, idealized numerical experiments, not measurements from deployed
 
 | Project | What it does |
 | :--- | :--- |
-| [File Twin](https://github.com/begovicy/file-twin) | Find matching files without deleting anything; review local HTML or JSON reports. [Desktop application](https://github.com/begovicy/file-twin/blob/main/docs/desktop-modern.png) · [Download](https://github.com/begovicy/file-twin/releases/tag/v0.3.0). |
+| [File Twin](https://github.com/begovicy/file-twin) | Find matching files without deleting anything; review local HTML or JSON reports. [Desktop application](https://github.com/begovicy/file-twin/blob/main/docs/desktop-modern.png) · [Download](https://github.com/begovicy/file-twin/releases/tag/v0.5.0). |
 | [Caption Workbench](https://github.com/begovicy/caption-workbench) | Edit captions, synchronize media and publish captioned MP4 offline. |
 | [Hane](https://github.com/begovicy/hane) | Turkish household budgeting, recurring bills, installment schedules and payment outlook. |
+| [Belge](https://github.com/begovicy/belge) | Local Turkish PDF page organizer and export. |
 
 ### Software engineering
 
@@ -154,6 +161,7 @@ Public release history, source and automated test runs. Some cross-platform chec
 | [file-twin](https://github.com/begovicy/file-twin) | [Versions](https://github.com/begovicy/file-twin/releases) | [Runs](https://github.com/begovicy/file-twin/actions) |
 | [caption-workbench](https://github.com/begovicy/caption-workbench) | [Versions](https://github.com/begovicy/caption-workbench/releases) | [Runs](https://github.com/begovicy/caption-workbench/actions) |
 | [hane](https://github.com/begovicy/hane) | [Versions](https://github.com/begovicy/hane/releases) | [Runs](https://github.com/begovicy/hane/actions) |
+| [belge](https://github.com/begovicy/belge) | [Versions](https://github.com/begovicy/belge/releases) | [Runs](https://github.com/begovicy/belge/actions) |
 
 ## Collaboration
 
@@ -165,6 +173,6 @@ Open to reproducible research, technical feedback and scoped collaborations with
 
 Publish working source, documented methods and examples that others can run. Keep limitations visible, use reproducible numerical experiments where possible, and welcome bug reports with minimal reproducible inputs.
 
-All sixteen software projects are MIT-licensed. Current versions are early-stage software and research prototypes; independent reviews and deployment-specific validation remain necessary.
+All seventeen software projects are MIT-licensed. Current versions are early-stage software and research prototypes; independent reviews and deployment-specific validation remain necessary.
 
 [Profile source and media tools](https://github.com/begovicy/begovicy) · [MIT license](LICENSE)
