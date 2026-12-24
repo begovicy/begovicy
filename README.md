@@ -14,6 +14,31 @@ Nine open-source software prototypes in scientific computing, AI evaluation, bio
 | [![reprostamp](assets/reprostamp.png)](https://github.com/begovicy/reprostamp) | [![signalprobe](assets/signalprobe.png)](https://github.com/begovicy/signalprobe) |
 | [![envshape](assets/envshape.png)](https://github.com/begovicy/envshape) | **Open development**<br>Public source, MIT licenses and documented limitations. |
 
+
+## What the software looks like when running
+
+### ORBITLAB interactive workbench
+
+[![Actual screenshot of ORBITLAB running in a browser](https://raw.githubusercontent.com/begovicy/orbitlab/main/assets/workbench.png)](https://github.com/begovicy/orbitlab#interactive-browser-workbench)
+
+Run the local application with `python webapp.py`. The screenshot shows an actual completed numerical simulation. [Installation and usage](https://github.com/begovicy/orbitlab#interactive-browser-workbench) · [v0.3.0](https://github.com/begovicy/orbitlab/releases/tag/v0.3.0).
+
+### Command-line tools
+
+The remaining tools currently run through a terminal. Every repository includes an actual captured command output, not a mock-up of a graphical application.
+
+| Project | Actual CLI output |
+| --- | --- |
+| [orbitlab](https://github.com/begovicy/orbitlab) | [Preview](https://github.com/begovicy/orbitlab/blob/main/assets/cli-preview.png) · [Full output](https://github.com/begovicy/orbitlab/blob/main/assets/cli-output.txt) |
+| [evaldelta](https://github.com/begovicy/evaldelta) | [Preview](https://github.com/begovicy/evaldelta/blob/main/assets/cli-preview.png) · [Full output](https://github.com/begovicy/evaldelta/blob/main/assets/cli-output.txt) |
+| [frameaudit](https://github.com/begovicy/frameaudit) | [Preview](https://github.com/begovicy/frameaudit/blob/main/assets/cli-preview.png) · [Full output](https://github.com/begovicy/frameaudit/blob/main/assets/cli-output.txt) |
+| [genesis-survival](https://github.com/begovicy/genesis-survival) | [Preview](https://github.com/begovicy/genesis-survival/blob/main/assets/cli-preview.png) · [Full output](https://github.com/begovicy/genesis-survival/blob/main/assets/cli-output.txt) |
+| [prometheus-thermal](https://github.com/begovicy/prometheus-thermal) | [Preview](https://github.com/begovicy/prometheus-thermal/blob/main/assets/cli-preview.png) · [Full output](https://github.com/begovicy/prometheus-thermal/blob/main/assets/cli-output.txt) |
+| [reprostamp](https://github.com/begovicy/reprostamp) | [Preview](https://github.com/begovicy/reprostamp/blob/main/assets/cli-preview.png) · [Full output](https://github.com/begovicy/reprostamp/blob/main/assets/cli-output.txt) |
+| [meridian-lab](https://github.com/begovicy/meridian-lab) | [Preview](https://github.com/begovicy/meridian-lab/blob/main/assets/cli-preview.png) · [Full output](https://github.com/begovicy/meridian-lab/blob/main/assets/cli-output.txt) |
+| [envshape](https://github.com/begovicy/envshape) | [Preview](https://github.com/begovicy/envshape/blob/main/assets/cli-preview.png) · [Full output](https://github.com/begovicy/envshape/blob/main/assets/cli-output.txt) |
+| [signalprobe](https://github.com/begovicy/signalprobe) | [Preview](https://github.com/begovicy/signalprobe/blob/main/assets/cli-preview.png) · [Full output](https://github.com/begovicy/signalprobe/blob/main/assets/cli-output.txt) |
+
 ## Computational demonstrations
 
 The animations are generated from the published project implementations. No stock footage or simulated clinical evidence is used.
