@@ -99,7 +99,6 @@ Source, examples, release history and automated test workflows are public. Follo
 | [reprostamp](https://github.com/begovicy/reprostamp) | [Versions](https://github.com/begovicy/reprostamp/releases) | [Runs](https://github.com/begovicy/reprostamp/actions) |
 | [signalprobe](https://github.com/begovicy/signalprobe) | [Versions](https://github.com/begovicy/signalprobe/releases) | [Runs](https://github.com/begovicy/signalprobe/actions) |
 | [envshape](https://github.com/begovicy/envshape) | [Versions](https://github.com/begovicy/envshape/releases) | [Runs](https://github.com/begovicy/envshape/actions) |
-
 | [rainwater-balance](https://github.com/begovicy/rainwater-balance) | [Versions](https://github.com/begovicy/rainwater-balance/releases) | [Runs](https://github.com/begovicy/rainwater-balance/actions) |
 
 ## Collaboration
