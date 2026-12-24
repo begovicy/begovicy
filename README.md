@@ -1,12 +1,10 @@
-# BEGOVIC
+<a href="https://github.com/begovicy"><img src="assets/engineering-identity.svg" width="100%" alt="BEGOVIC — independent open-source engineering, science and useful software"></a>
 
-**Open engineering. Reproducible science. Useful software.**
-
-An independent open-source portfolio from Türkiye, spanning computational science, engineering and tools for everyday life. The aim is to turn rigorous, inspectable methods into software people can actually use.
+Independent open-source work from Türkiye, with a focus on scientific computing, engineering and local-first products. Inspect the source, reproduce the results or download a working application.
 
 [Türkçe](README.tr.md) · [Projects](#project-directory) · [Research and results](#research-and-results) · [Releases](#release-and-test-status) · [All repositories](https://github.com/begovicy?tab=repositories)
 
-## Software you can use
+## Selected products
 
 <table>
   <tr>
@@ -114,7 +112,7 @@ The figures use simulated or fabricated data; they are not measurements from dep
 
 ## Release and test status
 
-Source, examples, release history and automated test workflows are public. Follow the links to inspect the actual results rather than a static status badge.
+Public release history, source and automated test runs. Some cross-platform checks have not passed or finished; consult the current runs before adopting a release. All listed software is currently early-stage.
 
 | Project | Releases | CI |
 | :--- | :---: | :---: |
