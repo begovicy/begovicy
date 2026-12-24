@@ -8,11 +8,17 @@ Türkiye'deki ve dünyadaki geliştiricilerin, araştırmacıların ve öğrenci
 
 ## Öne çıkan uygulamalar
 
+### [Belge](https://github.com/begovicy/belge)
+
+[![Belge — çalışan PDF düzenleme uygulaması](https://raw.githubusercontent.com/begovicy/belge/main/docs/demo.gif)](https://github.com/begovicy/belge)
+
+PDF sayfalarını cihazınızda görsel olarak sıralayın, döndürün, çoğaltın ve birleştirin. Türkçe arayüz ve yerel PDF çıktısı. [Kurulum ve kaynak kodu](https://github.com/begovicy/belge/releases/tag/v0.1.0) · [Video](https://github.com/begovicy/belge/blob/main/docs/demo.mp4)
+
 ### [Hane](https://github.com/begovicy/hane)
 
-[![Hane Türkçe bütçe uygulaması, kurgusal örnek veriler](https://raw.githubusercontent.com/begovicy/hane/main/docs/hane-desktop.png)](https://github.com/begovicy/hane)
+[![Hane Türkçe bütçe uygulaması, kurgusal örnek veriler](https://raw.githubusercontent.com/begovicy/hane/main/docs/hane-dashboard.png)](https://github.com/begovicy/hane)
 
-Gelir, gider, fatura, taksit ve düzenli ödemeleri takip edin. Türk lirası ve kuruş hesabı, yaklaşan ödemeler, 12 aylık görünüm, Excel CSV ve JSON yedekleme. Çevrimdışı ve üyelik gerektirmeden çalışır. [İndir](https://github.com/begovicy/hane/releases/tag/v0.1.0) · [Mobil görünüm](https://github.com/begovicy/hane/blob/main/docs/hane-mobile.png)
+Gelir, gider, fatura, taksit ve düzenli ödemeleri takip edin. Türk lirası ve kuruş hesabı, yaklaşan ödemeler, 12 aylık görünüm, Excel CSV ve JSON yedekleme. Çevrimdışı ve üyelik gerektirmeden çalışır. [İndir](https://github.com/begovicy/hane/releases/tag/v0.4.0) · [Mobil görünüm](https://github.com/begovicy/hane/blob/main/docs/hane-mobile.png)
 
 ### [Fieldwork](https://github.com/begovicy/fieldwork)
 
@@ -32,13 +38,13 @@ CSV dosyalarını SQL bilmeden kendi bilgisayarınızda inceleyin; verileri grup
 
 ### [File Twin](https://github.com/begovicy/file-twin)
 
-[![File Twin masaüstü uygulaması](https://raw.githubusercontent.com/begovicy/file-twin/main/docs/desktop-modern.png)](https://github.com/begovicy/file-twin)
+[![File Twin masaüstü uygulaması](https://raw.githubusercontent.com/begovicy/file-twin/main/docs/desktop-review.png)](https://github.com/begovicy/file-twin)
 
-Dosyalarınızı silmeden aynı içeriğe sahip kopyaları bulun, sonuçları inceleyin ve raporlayın. [Windows sürümünü indir](https://github.com/begovicy/file-twin/releases/tag/v0.3.0).
+Dosyalarınızı silmeden aynı içeriğe sahip kopyaları bulun, sonuçları inceleyin ve raporlayın. [Windows sürümünü indir](https://github.com/begovicy/file-twin/releases/tag/v0.5.0).
 
 ### [Caption Workbench](https://github.com/begovicy/caption-workbench)
 
-[![Caption Workbench çalışan altyazı düzenleyicisi](https://raw.githubusercontent.com/begovicy/caption-workbench/main/docs/workbench.png)](https://github.com/begovicy/caption-workbench)
+[![Caption Workbench çalışan altyazı düzenleyicisi](https://raw.githubusercontent.com/begovicy/caption-workbench/main/docs/studio-demo.gif)](https://github.com/begovicy/caption-workbench)
 
 Altyazıları yerel medya ile eşleştirin, zamanlamayı düzeltin, okunabilirliği inceleyin ve SRT/WebVTT biçiminde dışa aktarın. Dosya yükleme veya üyelik gerektirmez.
 
@@ -62,6 +68,7 @@ Altyazıları yerel medya ile eşleştirin, zamanlamayı düzeltin, okunabilirli
 | [File Twin](https://github.com/begovicy/file-twin) | Dosya silmeden aynı içeriğe sahip dosyaları bulma ve çevrimdışı raporlama |
 | [Caption Workbench](https://github.com/begovicy/caption-workbench) | Çevrimdışı altyazı düzenleme ve erişilebilir medya üretimi |
 | [Hane](https://github.com/begovicy/hane) | Türkçe hane bütçesi, taksit, fatura ve ödeme planlama |
+| [Belge](https://github.com/begovicy/belge) | Yerel PDF sayfa düzenleme ve birleştirme |
 
 Her proje için kaynak koduna, örnek verilere, sürümlere ve test sonuçlarına ilgili repodan ulaşabilirsiniz. İngilizce teknik belgeler ana referanstır.
 
