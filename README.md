@@ -44,6 +44,14 @@ All four applications run locally. Images are captures of working software using
 
 ## Research and results
 
+### Orbitlab — spatial three-body dynamics
+
+[![Computed Earth–Moon and Saturn–Titan periodic orbit projections](https://raw.githubusercontent.com/begovicy/orbitlab/main/docs/cr3bp-catalog.svg)](https://github.com/begovicy/orbitlab/blob/main/docs/cr3bp.md)
+
+Version 0.4 adds adaptive six-state propagation and 36-component variational equations. Two periodic orbit records from the published NASA/JPL API examples are reproduced with normalized position closure errors of 4.26 × 10⁻¹⁰ and 2.39 × 10⁻¹². These are numerical closure diagnostics in an idealized model, not spacecraft navigation accuracy or NASA validation.
+
+[Research method and reproduction](https://github.com/begovicy/orbitlab/blob/main/docs/cr3bp.md) · [Release 0.4.0](https://github.com/begovicy/orbitlab/releases/tag/v0.4.0)
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -76,7 +84,7 @@ These are local, idealized numerical experiments, not measurements from deployed
 
 | Project | What it does |
 | :--- | :--- |
-| [Orbitlab](https://github.com/begovicy/orbitlab) | Simulate idealized two-body dynamics and verify numerical convergence. |
+| [Orbitlab](https://github.com/begovicy/orbitlab) | Compare two-body integrators; propagate spatial restricted three-body catalog orbits and analyze variational dynamics. |
 | [Prometheus Thermal](https://github.com/begovicy/prometheus-thermal) | Solve one-dimensional heat conduction in layered materials. |
 | [Genesis Survival](https://github.com/begovicy/genesis-survival) | Estimate survival curves and restricted mean survival time from right-censored data. Research use only. |
 | [Planar Estimation](https://github.com/begovicy/planar-estimation) | Estimate state from irregular, noisy position observations and export uncertainty. |
