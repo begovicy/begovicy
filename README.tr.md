@@ -40,6 +40,7 @@ CSV dosyalarını kendi bilgisayarınızda analiz edin, farklı veri kümelerini
 | [Signalprobe](https://github.com/begovicy/signalprobe) | HTTP servis erişilebilirliği ve gecikme gözlemleri |
 | [Envshape](https://github.com/begovicy/envshape) | Ortam değişkenleri ve yapılandırma doğrulaması |
 | [Rainwater Balance](https://github.com/begovicy/rainwater-balance) | Yağmur suyu depolama, içme dışı su talebi ve kuraklık senaryoları |
+| [Circuit Lab](https://github.com/begovicy/circuit-lab) | DC elektronik devre analizi, akım ve güç dengesi, bileşen taraması |
 
 Her proje için kaynak koduna, örnek verilere, sürümlere ve test sonuçlarına ilgili repodan ulaşabilirsiniz. İngilizce teknik belgeler ana referanstır.
 
