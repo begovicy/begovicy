@@ -8,7 +8,7 @@ Independent work on scientific computing and reliable software.
 
 [![Orbitlab running a numerical experiment](https://raw.githubusercontent.com/begovicy/orbitlab/main/assets/workbench.png)](https://github.com/begovicy/orbitlab#interactive-browser-workbench)
 
-[Run locally](https://github.com/begovicy/orbitlab#interactive-browser-workbench) · [Validation](https://github.com/begovicy/orbitlab/blob/main/docs/validation.md) · [Release 0.3.0](https://github.com/begovicy/orbitlab/releases/tag/v0.3.0)
+[Run locally](https://github.com/begovicy/orbitlab#interactive-browser-workbench) · [Validation](https://github.com/begovicy/orbitlab/blob/main/docs/validation.md) · [Release 0.3.1](https://github.com/begovicy/orbitlab/releases/tag/v0.3.1)
 
 **[Meridian](https://github.com/begovicy/meridian-lab)** — repeat computational experiments in fresh workspaces and compare artifact hashes. See the [physics workflow](https://github.com/begovicy/meridian-lab/blob/main/docs/physics-workflow.md), which has been exercised in three local repetitions.
 
