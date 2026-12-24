@@ -40,7 +40,13 @@ Independent open-source work from Türkiye, with a focus on scientific computing
   </tr>
 </table>
 
-All four applications run locally. Images are captures of working software using generated sample inputs.
+### [Hane — everyday budgeting in Türkiye](https://github.com/begovicy/hane)
+
+[![Hane, running with fabricated Turkish household budget data](https://raw.githubusercontent.com/begovicy/hane/main/docs/hane-desktop.png)](https://github.com/begovicy/hane)
+
+A Turkish-language offline household ledger for income, bills, installment plans, recurring payments and upcoming expenses. Open locally, no registration or bank connection required. [Download](https://github.com/begovicy/hane/releases/tag/v0.1.0) · [Mobile layout](https://github.com/begovicy/hane/blob/main/docs/hane-mobile.png)
+
+All five applications run locally. Images are captures of working software using generated sample inputs.
 
 ## Research and results
 
@@ -115,7 +121,8 @@ These are local, idealized numerical experiments, not measurements from deployed
 | Project | What it does |
 | :--- | :--- |
 | [File Twin](https://github.com/begovicy/file-twin) | Find matching files without deleting anything; review local HTML or JSON reports. [Desktop application](https://github.com/begovicy/file-twin/blob/main/docs/desktop-modern.png) · [Download](https://github.com/begovicy/file-twin/releases/tag/v0.3.0). |
-| [Caption Workbench](https://github.com/begovicy/caption-workbench) | Edit captions, synchronize media and review subtitle timing offline. |
+| [Caption Workbench](https://github.com/begovicy/caption-workbench) | Edit captions, synchronize media and publish captioned MP4 offline. |
+| [Hane](https://github.com/begovicy/hane) | Turkish household budgeting, recurring bills, installment schedules and payment outlook. |
 
 ### Software engineering
 
@@ -146,6 +153,7 @@ Public release history, source and automated test runs. Some cross-platform chec
 | [circuit-lab](https://github.com/begovicy/circuit-lab) | [Versions](https://github.com/begovicy/circuit-lab/releases) | [Runs](https://github.com/begovicy/circuit-lab/actions) |
 | [file-twin](https://github.com/begovicy/file-twin) | [Versions](https://github.com/begovicy/file-twin/releases) | [Runs](https://github.com/begovicy/file-twin/actions) |
 | [caption-workbench](https://github.com/begovicy/caption-workbench) | [Versions](https://github.com/begovicy/caption-workbench/releases) | [Runs](https://github.com/begovicy/caption-workbench/actions) |
+| [hane](https://github.com/begovicy/hane) | [Versions](https://github.com/begovicy/hane/releases) | [Runs](https://github.com/begovicy/hane/actions) |
 
 ## Collaboration
 
@@ -157,6 +165,6 @@ Open to reproducible research, technical feedback and scoped collaborations with
 
 Publish working source, documented methods and examples that others can run. Keep limitations visible, use reproducible numerical experiments where possible, and welcome bug reports with minimal reproducible inputs.
 
-All fifteen software projects are MIT-licensed. Current versions are early-stage software and research prototypes; independent reviews and deployment-specific validation remain necessary.
+All sixteen software projects are MIT-licensed. Current versions are early-stage software and research prototypes; independent reviews and deployment-specific validation remain necessary.
 
 [Profile source and media tools](https://github.com/begovicy/begovicy) · [MIT license](LICENSE)
