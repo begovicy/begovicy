@@ -27,3 +27,5 @@
 CI links indicate where to inspect hosted checks, not that checks have passed. Vardiya currently includes a CI template rather than an active workflow. Synthetic examples and numerical models are documented separately from observed data. No independently certified deployment is claimed.
 
 [Return to profile](../README.md)
+
+[Quality roadmap](../QUALITY.md) | [Historical portfolio verification](../verification/2026-12-25.md). These reports describe their recorded revisions, not every current commit.

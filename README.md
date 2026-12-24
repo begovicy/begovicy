@@ -59,3 +59,5 @@ Conservative finite-volume heat conduction with interface resistance and analyti
 Current projects are early-stage software and research prototypes. No safety-critical certification is claimed.
 
 [Full directory and verification links](docs/projects.md) · [Contribution guide](CONTRIBUTING.md) · [Profile visual reproduction](docs/profile-design.md)
+
+[Quality roadmap](QUALITY.md) | [Previous portfolio verification, 24 Dec 2026](verification/2026-12-24.md) | [Previous portfolio verification, 25 Dec 2026](verification/2026-12-25.md) | [Previous profile and release links](https://github.com/begovicy/begovicy/blob/b7fe475/README.md)

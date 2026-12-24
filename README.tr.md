@@ -35,3 +35,5 @@ Bu deney, idealize edilmiş matematiksel modeldeki yakınsamayı gösterir. Ger�
 Açık kaynak kod, doğrulanabilir sonuçlar, yeniden üretilebilir deneyler, açık sınırlamalar ve gerçek kullanıcı ihtiyaçları. Yerel test sonuçları bağımsız dış inceleme veya güvenlik sertifikası yerine geçmez. Mevcut yazılımlar erken aşamadadır.
 
 [Proje dizini ve test bağlantıları](docs/projects.md) · [Görselin üretim yöntemi](docs/profile-design.md)
+
+[Kalite yol haritası](QUALITY.md) | [25 Aralık 2026 doğrulama kaydı](verification/2026-12-25.md) | [Onceki profil ve surumler](https://github.com/begovicy/begovicy/blob/b7fe475/README.tr.md)
