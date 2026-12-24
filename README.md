@@ -4,7 +4,7 @@
 
 Building tools that make computation easier to inspect, reproduce and use. The work spans scientific computing, data analysis, robotics, machine learning evaluation and reliable software.
 
-[Projects](#project-directory) · [Research and results](#research-and-results) · [Releases](#release-and-test-status) · [All repositories](https://github.com/begovicy?tab=repositories)
+[Türkçe](README.tr.md) · [Projects](#project-directory) · [Research and results](#research-and-results) · [Releases](#release-and-test-status) · [All repositories](https://github.com/begovicy?tab=repositories)
 
 ## Software you can use
 
@@ -93,6 +93,12 @@ Source, examples, release history and automated test workflows are public. Follo
 | [reprostamp](https://github.com/begovicy/reprostamp) | [Versions](https://github.com/begovicy/reprostamp/releases) | [Runs](https://github.com/begovicy/reprostamp/actions) |
 | [signalprobe](https://github.com/begovicy/signalprobe) | [Versions](https://github.com/begovicy/signalprobe/releases) | [Runs](https://github.com/begovicy/signalprobe/actions) |
 | [envshape](https://github.com/begovicy/envshape) | [Versions](https://github.com/begovicy/envshape/releases) | [Runs](https://github.com/begovicy/envshape/actions) |
+
+## Collaboration
+
+Open to reproducible research, technical feedback and scoped collaborations with developers, students and research groups in Türkiye and internationally. Contributions in English and Turkish are welcome.
+
+[Contribution guide](CONTRIBUTING.md) · [Propose a collaboration](https://github.com/begovicy/begovicy/issues/new) · [Türkçe proje rehberi](README.tr.md)
 
 ## Working principles
 
