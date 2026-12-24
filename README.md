@@ -80,6 +80,12 @@ The figures use simulated or fabricated data; they are not measurements from dep
 | [Evaldelta](https://github.com/begovicy/evaldelta) | Compare paired model scores with bootstrap uncertainty estimates. |
 | [Reprostamp](https://github.com/begovicy/reprostamp) | Create and verify SHA-256 file manifests. |
 
+### Everyday tools
+
+| Project | What it does |
+| :--- | :--- |
+| [File Twin](https://github.com/begovicy/file-twin) | Find matching files without deleting anything; review local HTML or JSON reports. [Example report](https://github.com/begovicy/file-twin/blob/main/docs/example.png). |
+
 ### Software engineering
 
 | Project | What it does |
@@ -107,6 +113,7 @@ Source, examples, release history and automated test workflows are public. Follo
 | [envshape](https://github.com/begovicy/envshape) | [Versions](https://github.com/begovicy/envshape/releases) | [Runs](https://github.com/begovicy/envshape/actions) |
 | [rainwater-balance](https://github.com/begovicy/rainwater-balance) | [Versions](https://github.com/begovicy/rainwater-balance/releases) | [Runs](https://github.com/begovicy/rainwater-balance/actions) |
 | [circuit-lab](https://github.com/begovicy/circuit-lab) | [Versions](https://github.com/begovicy/circuit-lab/releases) | [Runs](https://github.com/begovicy/circuit-lab/actions) |
+| [file-twin](https://github.com/begovicy/file-twin) | [Versions](https://github.com/begovicy/file-twin/releases) | [Runs](https://github.com/begovicy/file-twin/actions) |
 
 ## Collaboration
 
@@ -118,6 +125,6 @@ Open to reproducible research, technical feedback and scoped collaborations with
 
 Publish working source, documented methods and examples that others can run. Keep limitations visible, use reproducible numerical experiments where possible, and welcome bug reports with minimal reproducible inputs.
 
-All thirteen software projects are MIT-licensed. Current versions are early-stage software and research prototypes; independent reviews and deployment-specific validation remain necessary.
+All fourteen software projects are MIT-licensed. Current versions are early-stage software and research prototypes; independent reviews and deployment-specific validation remain necessary.
 
 [Profile source and media tools](https://github.com/begovicy/begovicy) · [MIT license](LICENSE)
