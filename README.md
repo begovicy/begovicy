@@ -50,7 +50,7 @@ A Turkish-language offline household ledger for income, bills, installment plans
 
 [![Actual Belge browser workflow: assemble, reorder, rotate and duplicate PDF pages](https://raw.githubusercontent.com/begovicy/belge/main/docs/demo.gif)](https://github.com/begovicy/belge)
 
-Visual PDF assembly with light/dark themes, adjustable thumbnails, ordered page ranges, keyboard navigation and local export. [Download and setup](https://github.com/begovicy/belge/releases/tag/v0.2.0) · [Video](https://github.com/begovicy/belge/blob/main/docs/demo.mp4)
+Visual PDF assembly with light/dark themes, adjustable thumbnails, ordered page ranges, keyboard navigation and local export. [Download and setup](https://github.com/begovicy/belge/releases/tag/v0.3.0) · [Video](https://github.com/begovicy/belge/blob/main/docs/demo.mp4)
 
 All six applications run locally. Images are captures of working software using generated sample inputs.
 
@@ -126,7 +126,7 @@ These are local, idealized numerical experiments, not measurements from deployed
 
 | Project | What it does |
 | :--- | :--- |
-| [File Twin](https://github.com/begovicy/file-twin) | Find matching files without deleting anything; review local HTML or JSON reports. [Desktop application](https://github.com/begovicy/file-twin/blob/main/docs/desktop-modern.png) · [Download](https://github.com/begovicy/file-twin/releases/tag/v0.5.0). |
+| [File Twin](https://github.com/begovicy/file-twin) | Find matching files without deleting anything; review local HTML or JSON reports. [Desktop application](https://github.com/begovicy/file-twin/blob/main/docs/desktop-review.png) · [Download](https://github.com/begovicy/file-twin/releases/tag/v0.5.0). |
 | [Caption Workbench](https://github.com/begovicy/caption-workbench) | Edit captions, synchronize media and publish captioned MP4 offline. |
 | [Hane](https://github.com/begovicy/hane) | Turkish household budgeting, recurring bills, installment schedules and payment outlook. |
 | [Belge](https://github.com/begovicy/belge) | Local Turkish PDF page organizer and export. |
@@ -167,7 +167,7 @@ Public release history, source and automated test runs. Some cross-platform chec
 
 Open to reproducible research, technical feedback and scoped collaborations with developers, students and research groups in Türkiye and internationally. Contributions in English and Turkish are welcome.
 
-[Contribution guide](CONTRIBUTING.md) · [Propose a collaboration](https://github.com/begovicy/begovicy/issues/new) · [Türkçe proje rehberi](README.tr.md)
+[Product quality standards and roadmap](QUALITY.md) · [Contribution guide](CONTRIBUTING.md) · [Propose a collaboration](https://github.com/begovicy/begovicy/issues/new) · [Türkçe proje rehberi](README.tr.md)
 
 ## Working principles
 
