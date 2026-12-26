@@ -24,7 +24,7 @@ Rust-based continuous-time verification research on the ARCH-COMP spacecraft doc
 
 The timing comparison is against the project's full recurrent replay path on the same pilot; including the t=9 s cache loading gives 2.75×. The full 40-second horizon and independent numerical audit remain incomplete. Not a physical flight-safety certification.
 
-Repository planned: `begovic-orbit`. The source and evidence publication package is being prepared; the complete checkpoint archive is local.
+[Source snapshot and evidence](https://github.com/begovicy/begovic-orbit) · [Reproduction instructions](https://github.com/begovicy/begovic-orbit/blob/main/REPRODUCE.md). The complete checkpoint archive remains local; a fresh checkout compiles but does not reproduce the full numerical result.
 
 ### [research-records](https://github.com/begovicy/research-records)
 
