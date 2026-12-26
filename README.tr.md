@@ -1,8 +1,8 @@
-![Emir Tekin · Yazılım geliştirici · Python, Rust ve SQL · Uzaktan çalışmaya açık](assets/remote-profile.svg)
+![Begovic · Yazılım geliştirici · Python, Rust ve SQL · Uzaktan çalışmaya açık](assets/remote-profile.svg)
 
 **[LinkedIn’den iletişime geç](https://www.linkedin.com/in/emirkantekin/)** · [22 proje](docs/projects.md) · [Test raporu](verification/cli-checks.md) · [English](README.md)
 
-Merhaba, ben Emir. İstanbul’da yaşıyorum. Verilerdeki değişiklikleri ve yazılımlardaki performans kayıplarını tespit eden araçlar geliştiriyorum. **Uzaktan çalışabileceğim junior yazılım geliştirme ve test otomasyonu pozisyonları** arıyorum. Ücretli proje bazlı işlere de açığım.
+Merhaba, ben Begovic. İstanbul’da yaşıyorum. Verilerdeki değişiklikleri ve yazılımlardaki performans kayıplarını tespit eden araçlar geliştiriyorum. **Uzaktan çalışabileceğim junior yazılım geliştirme ve test otomasyonu pozisyonları** arıyorum. Ücretli proje bazlı işlere de açığım.
 
 ## Projelerim
 

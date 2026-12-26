@@ -1,8 +1,8 @@
-![Emir Tekin · Software developer · Python, Rust and SQL · Open to remote work](assets/remote-profile.svg)
+![Begovic · Software developer · Python, Rust and SQL · Open to remote work](assets/remote-profile.svg)
 
 **[Message me on LinkedIn](https://www.linkedin.com/in/emirkantekin/)** · [22 projects](docs/projects.md) · [Test report](verification/cli-checks.md) · [Türkçe](README.tr.md)
 
-I'm Emir, a developer based in Istanbul, Türkiye. I build tools that catch changes in data and software performance. I'm looking for a **remote junior developer or QA automation role**, and I'm available for paid freelance work.
+I'm Begovic, a developer based in Istanbul, Türkiye. I build tools that catch changes in data and software performance. I'm looking for a **remote junior developer or QA automation role**, and I'm available for paid freelance work.
 
 ## What I build
 

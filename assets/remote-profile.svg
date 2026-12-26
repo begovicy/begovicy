@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
-<title>Emir Tekin | Software developer</title>
+<title>Begovic | Software developer</title>
 <desc>Projected Earth-Moon trajectory from ORBITLAB. Coordinates from docs/identity-data.json.</desc>
 <rect width="1200" height="300" fill="#081725"/>
 <path d="M627 0L627 300" stroke="#112a3a" stroke-width="1"/>
@@ -127,7 +127,7 @@
 <circle cx="947" cy="150" r="3" fill="#6197af" stroke="none" stroke-width="1"/>
 <circle cx="69" cy="67" r="7" fill="#50edbd" stroke="none" stroke-width="1"/>
 <text x="90" y="74" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#66f2d2">OPEN TO REMOTE WORK</text>
-<text x="59" y="157" font-family="Arial, sans-serif" font-size="78" font-weight="700" fill="#f6f9ff">Emir Tekin</text>
+<text x="59" y="157" font-family="Arial, sans-serif" font-size="78" font-weight="700" fill="#f6f9ff">Begovic</text>
 <text x="62" y="210" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="#c5d9e8">Software Developer</text>
 <text x="62" y="254" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#75e6d0">Python   /   Rust   /   SQL</text>
 </svg>
