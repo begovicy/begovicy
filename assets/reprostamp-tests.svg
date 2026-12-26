@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="32" viewBox="0 0 210 32">
+<title>reprostamp | 17 local tests passed</title>
+<rect width="210" height="32" rx="6" fill="#12283a"/>
+<path d="M112 0H204Q210 0 210 6V26Q210 32 204 32H112Z" fill="#96f4d8"/>
+<path d="M12 16l4 4 7-8" stroke="#96f4d8" stroke-width="2" fill="none"/>
+<g font-family="Arial, sans-serif" font-size="14" font-weight="bold">
+<text x="30" y="21" fill="#fff">reprostamp</text>
+<text x="161" y="21" text-anchor="middle" fill="#0b2634">17 passed</text>
+</g>
+</svg>
