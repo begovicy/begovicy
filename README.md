@@ -2,7 +2,7 @@
 
 **)** · [22 projects](docs/projects.md) · [Test report](verification/cli-checks.md) · [Türkçe](README.tr.md)
 
-I’m Emirkan, a software developer in Istanbul. I build tools that catch data errors and performance regressions. I’m available for **remote junior developer and QA automation roles** and freelance projects.
+I’m a software developer in Istanbul. I build tools that catch data errors and performance regressions. I’m available for **remote junior developer and QA automation roles** and freelance projects.
 
 ## What a failing test looks like
 
