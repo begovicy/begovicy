@@ -1,6 +1,6 @@
-![Emirkan Tekin · Python, SQL, Rust · Veri doğrulama ve test otomasyonu](assets/emirkan-orbit.png)
+[· Python, SQL, Rust · Veri doğrulama ve test otomasyonu]
 
-**[LinkedIn’den iletişime geç](https://www.linkedin.com/in/emirkantekin/)** · [22 proje](docs/projects.md) · [Test raporu](verification/cli-checks.md) · [English](README.md)
+ · [22 proje](docs/projects.md) · [Test raporu](verification/cli-checks.md) · [English](README.md)
 
 İstanbul’da yaşayan bir yazılım geliştiriciyim. Python ile veri hatalarını ve performans kayıplarını yakalayan araçlar geliştiriyorum. Uzaktan çalışabileceğim junior yazılım geliştirme ve test otomasyonu pozisyonlarına ve proje bazlı işlere açığım.
 
