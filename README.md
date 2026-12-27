@@ -1,4 +1,4 @@
-![Begovic · Python, SQL, Rust · Data validation and QA automation](assets/emirkan-orbit.png)
+![Begovic · Python, SQL, Rust · Data validation and QA automation](assets-orbit.png)
 
 **)** · [22 projects](docs/projects.md) · [Test report](verification/cli-checks.md) · [Türkçe](README.tr.md)
 
