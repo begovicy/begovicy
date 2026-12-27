@@ -1,39 +1,28 @@
-[· Python, SQL, Rust · Veri doğrulama ve test otomasyonu]
+![Begovic · Veri kalitesi ve yazılım doğrulama](assets/begovic.svg)
 
- · [22 proje](docs/projects.md) · [Test raporu](verification/cli-checks.md) · [English](README.md)
+[English](README.md)  ·  [22 proje](docs/projects.md)  ·  [Test sonuçları](verification/cli-checks.md)  ·  [Kapaktaki yörünge](docs/profile-design.md)
 
-İstanbul’da yaşayan bir yazılım geliştiriciyim. Python ile veri hatalarını ve performans kayıplarını yakalayan araçlar geliştiriyorum. Uzaktan çalışabileceğim junior yazılım geliştirme ve test otomasyonu pozisyonlarına ve proje bazlı işlere açığım.
+Veri hatalarını, yavaşlayan kareleri ve dosyalardaki beklenmedik değişiklikleri yakalayan araçlar geliştiriyorum. İstanbul’dayım. Uzaktan çalışabileceğim junior yazılım geliştirme ve test otomasyonu pozisyonlarına ve proje bazlı işlere açığım.
 
-## Bir test neyi yakaladı?
+## Kenetlenirken ne kadar hız fazla?
 
-Frameaudit’in örnek verisinde kare süresinin 99. yüzdelik değeri **10,00 ms’den 29,65 ms’ye** çıktı. Artış %10 sınırını aştığı için araç testi durdurdu. [Örneği kendi bilgisayarında çalıştır](verification/cli-checks.md#reproduce-a-detected-regression)
+Saniyede **40 cm** ilerleyen bir araç, simülasyonda 120 metre uzaktayken sınırın altında kalıyor. Aynı hız 60 metrede fazla. [ORBIT](https://github.com/begovicy/begovic-orbit) projesinde sinir ağının yönettiği aracı farklı başlangıç konumları ve hızları için Rust ile inceliyorum. İki ölçüm arasındaki zamanı da hesaba katıyorum.
 
-## Seçili projeler
+[Üç örneği dene](docs/orbit.tr.md) · [Rust hesabı](https://github.com/begovicy/begovic-orbit/blob/main/src/numeric.rs#L487-L494) · [Tekrarlama sınırları](https://github.com/begovicy/begovic-orbit/blob/main/REPRODUCE.md)
 
-**[Frameaudit](https://github.com/begovicy/frameaudit)** · Python<br>
-İki sürümün kare sürelerini karşılaştırır. Yavaşlama belirlediğin sınırı aşarsa test başarısız olur. [Örnek test](verification/cli-checks.md#reproduce-a-detected-regression)
+Modelin varsayımları altında yerel çalışmada **40 saniyenin ilk 12 saniyesi** kapsandı. Kalan 28 saniye belirsiz. Bağımsız sayısal inceleme bekleniyor. GitHub’daki 9. aşama dosyaları 12 saniyelik sonucu yeniden üretmeye yetmiyor.
 
-**[Reprostamp](https://github.com/begovicy/reprostamp)** · Python<br>
-Bir deneyden önceki ve sonraki dosyaları karşılaştırır. Eklenen, silinen ve değişen dosyaları listeler. [Rapor](https://github.com/begovicy/reprostamp/blob/main/docs/visual-report.png)
+## Bilgisayarında deneyebileceğin araçlar
 
-**[Signalprobe](https://github.com/begovicy/signalprobe)** · Node.js<br>
-Birden fazla HTTP adresini kontrol eder ve sonuçları JSON biçiminde sıralar. [Kontroller](https://github.com/begovicy/signalprobe/blob/main/docs/visual-report.png)
+| Proje | Ne yapıyor? | Örnek |
+| :--- | :--- | :--- |
+| [Frameaudit](https://github.com/begovicy/frameaudit) | Kare süresindeki artışı bulur. Örnekte p99 değeri 10,00 ms’den 29,65 ms’ye çıktı. | [Testi çalıştır](verification/cli-checks.md#reproduce-a-detected-regression) |
+| [Reprostamp](https://github.com/begovicy/reprostamp) | Deney öncesi ve sonrası dosya özetlerini karşılaştırır. | [Rapor](https://github.com/begovicy/reprostamp/blob/main/docs/visual-report.png) |
+| [Signalprobe](https://github.com/begovicy/signalprobe) | HTTP uç noktalarını kontrol eder ve sıralı JSON çıktısı verir. | [Rapor](https://github.com/begovicy/signalprobe/blob/main/docs/visual-report.png) |
+| [Stok Atölye](https://github.com/begovicy/stok-atolye) | Stok hareketlerini izler ve CSV çıktısı alır. | [Demo](https://github.com/begovicy/stok-atolye/blob/main/docs/demo.gif) |
 
-**[Stok Atölye](https://github.com/begovicy/stok-atolye)** · Web<br>
-Küçük işletmeler için stok hareketlerini kaydeder, azalan ürünleri gösterir ve CSV çıktısı verir. [Demoyu izle](https://github.com/begovicy/stok-atolye/blob/main/docs/demo.gif)
+26 Aralık 2026’da Windows üzerinde üç araçta **59 yerel test geçti**.
 
-26 Aralık 2026’da Windows’ta çalıştırdığım **59 yerel testin tamamı geçti**. Rozetlerden sürüm bilgilerine, komutlara ve test listesine ulaşabilirsin.
+[Frameaudit · 26](verification/cli-checks.md) · [Reprostamp · 17](verification/cli-checks.md) · [Signalprobe · 16](verification/cli-checks.md) · [Araştırma arşivi](https://github.com/begovicy/research-records/blob/main/studies/README.md)
 
-[![frameaudit · 26 test geçti](assets/frameaudit-tests.svg)](verification/cli-checks.md) [![reprostamp · 17 test geçti](assets/reprostamp-tests.svg)](verification/cli-checks.md) [![signalprobe · 16 test geçti](assets/signalprobe-tests.svg)](verification/cli-checks.md)
-
-## Rust ile sayısal araştırma
-
-[BEGOVIC ORBIT](https://github.com/begovicy/begovic-orbit) projesinde, simülasyonda uzay aracının kenetlenmesini yöneten bir sinir ağını inceliyorum. Modelin sayısal varsayımları altında ilk **12 saniyede 31.829 bölgenin tamamı SAFE** olarak sınıflandırıldı. Bu süre 40 saniyelik zaman ufkunun %30’una karşılık geliyor. Bağımsız sayısal inceleme henüz tamamlanmadı. 12 saniyelik sonucu yeniden üretmek için gereken kontrol noktalarının tamamı açık depoda yer almıyor.
-
-[Kapsam grafiği](https://github.com/begovicy/begovic-orbit/blob/main/figures/coverage.svg) · [Yeniden üretim koşulları](https://github.com/begovicy/begovic-orbit/blob/main/REPRODUCE.md) · [19 araştırma kaydı](https://github.com/begovicy/research-records/blob/main/studies/README.md) · [Kapaktaki yörüngenin verisi](docs/identity-data.json)
-
-## Birlikte çalışalım
-
-Kodlama ve testlerde yapay zekâ araçlarından yararlanıyorum. Projelerime örnek veriler ve tekrarlanabilir kontroller ekliyorum.
-
-Düzenli kontrol ettiğin CSV dosyaları, aralıklı hata veren bir API veya yavaşlayan bir uygulama varsa [LinkedIn’den kısaca sorunu ve beklediğin çıktıyı yazabilirsin](https://www.linkedin.com/in/emirkantekin/).
+Geliştirme ve testlerde yapay zekâ araçlarından yararlanıyorum. Proje görüşmeleri için [LinkedIn’den yazabilirsin](https://www.linkedin.com/in/emirkantekin/).

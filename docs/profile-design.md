@@ -1,13 +1,16 @@
-# Profile identity / reproduction
+# The orbit in the banner
 
-The masthead is not an AI-generated decorative illustration. It uses the XY trajectory and four measured shooting residuals from ORBITLAB's numerical correction experiment, recorded at revision [eb7848f](https://github.com/begovicy/orbitlab/tree/eb7848f17f0b71761ede5ee41213850f7e36d49e).
+The gold point marks sample 46 of 129 in an idealized Earth–Moon simulation from [Orbitlab](https://github.com/begovicy/orbitlab/tree/eb7848f17f0b71761ede5ee41213850f7e36d49e). The horizontal and vertical scales are equal. Colour indicates order along the path. The dotted circles are decorative.
 
-The compact input snapshot is [identity-data.json](identity-data.json). The generator uses Python's standard library:
+The docking controller discussed in [ORBIT](https://github.com/begovicy/begovic-orbit) is a separate experiment.
+
+## Rebuild and check
+
+From this repository, use Python 3.10 or later with the standard library.
 
 ```sh
-python tools/render_identity.py
+python tools/profile_banner.py
+python tools/check_profile.py
 ```
 
-Output: `assets/engineering-identity.svg`. The orbit projection uses equal spatial scales. The convergence inset is a logarithmic residual sequence, not a time series or a claim of physical measurement. The numerical report and source revision are linked on the profile. The data are from an idealized Earth–Moon CR3BP simulation.
-
-Design: a restrained dark technical masthead, evidence-first research feature, fewer featured projects, and a complete separate project directory. No fabricated stars, contribution counts, affiliations or certifications.
+The generator reads [129 coordinate pairs](identity-data.json) and writes [the SVG banner](../assets/begovic.svg). The older engineering identity graphic can still be generated with `tools/render_identity.py`.
