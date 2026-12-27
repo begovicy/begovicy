@@ -23,6 +23,8 @@ Modelin varsayımları altında yerel çalışmada **40 saniyenin ilk 12 saniyes
 
 26 Aralık 2026’da Windows üzerinde üç araçta **59 yerel test geçti**.
 
+[18 test iş akışının durumu](docs/projects.md)
+
 [Frameaudit · 26](verification/cli-checks.md) · [Reprostamp · 17](verification/cli-checks.md) · [Signalprobe · 16](verification/cli-checks.md) · [Araştırma arşivi](https://github.com/begovicy/research-records/blob/main/studies/README.md)
 
 Geliştirme ve testlerde yapay zekâ araçlarından yararlanıyorum. Proje görüşmeleri için [LinkedIn’den yazabilirsin](https://www.linkedin.com/in/emirkantekin/).

@@ -20,4 +20,19 @@ for page in [*root.glob("README*.md"), *root.glob("docs/*.md")]:
     for link in re.findall(r"\]\(([^)]+)\)", page.read_text(encoding="utf8")):
         if not link.startswith(("http:", "https:", "#", "mailto:")):
             assert (page.parent / link.split("#")[0]).exists(), (page, link)
+directory = (root / "docs/projects.md").read_text(encoding="utf8")
+badges = set()
+for row in directory.splitlines():
+    if "/badge.svg?" not in row:
+        continue
+    repo = row.split("](", 1)[1].split(")", 1)[0]
+    workflow = f"{repo}/actions/workflows/tests.yml"
+    assert f"]({workflow}/badge.svg?branch=main)]({workflow}?query=branch%3Amain)" in row, repo
+    assert repo not in badges, repo
+    badges.add(repo)
+for page in root.glob("README*.md"):
+    assert f"[{len(badges)} test " in page.read_text(encoding="utf8") or (
+        f"[Live status of {len(badges)} test " in page.read_text(encoding="utf8")
+    ), page
+print(f"Verified {len(badges)} workflow badge destinations against project rows.")
 print("Profile banner, both languages, six examples and local links passed.")

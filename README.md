@@ -23,6 +23,8 @@ At **40 cm/s**, a simulated spacecraft meets the speed limit at 120 metres but e
 
 **59 local tests passed** on Windows across three tools on 26 December 2026.
 
+[Live status of 18 test workflows](docs/projects.md)
+
 [Frameaudit · 26](verification/cli-checks.md) · [Reprostamp · 17](verification/cli-checks.md) · [Signalprobe · 16](verification/cli-checks.md) · [Research archive](https://github.com/begovicy/research-records/blob/main/studies/README.md)
 
 I use AI tools for development and testing. For a project enquiry, [message me on LinkedIn](https://www.linkedin.com/in/emirkantekin/).
