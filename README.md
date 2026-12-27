@@ -1,4 +1,4 @@
-![Begovic · Python, SQL, Rust · Data validation and QA automation]
+[Begovic · Python, SQL, Rust · Data validation and QA automation]
 
 **)** · [22 projects](docs/projects.md) · [Test report](verification/cli-checks.md) · [Türkçe](README.tr.md)
 
