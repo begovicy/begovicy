@@ -3,7 +3,19 @@ import re
 from decimal import Decimal
 
 
+BASE = 20
+SLOPE = Decimal("0.2054")
+
+
 def check_examples(markdown, *, turkish):
+    coefficient = str(SLOPE)
+    if turkish:
+        formula = f"hız sınırı = {BASE} + {coefficient.replace('.', ',')} × mesafe"
+    else:
+        formula = f"speed limit = {BASE} + {coefficient} × distance"
+    if re.findall(r"^`([^`]+)`$", markdown, re.M) != [formula]:
+        raise ValueError("Missing or incorrect ORBIT speed-limit formula")
+
     blocks = re.findall(
         r"<details>\s*<summary>(.*?)</summary>\s*(.*?)\s*</details>",
         markdown, re.S,
@@ -13,7 +25,7 @@ def check_examples(markdown, *, turkish):
     answers = dict(blocks)
     for distance, speed in [(120, 40), (60, 40), (60, 30)]:
         title = f"{distance} m · {speed} cm/s"
-        limit = 20 + Decimal("0.2054") * distance
+        limit = BASE + SLOPE * distance
         margin = limit - speed
         labels = ("Sınırın altında", "Sınır aşıldı") if turkish else (
             "Within the limit", "Over the limit"

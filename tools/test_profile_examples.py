@@ -8,6 +8,9 @@ from orbit_examples import check_examples
 class ProfileExamples(unittest.TestCase):
     def test_bilingual_answers(self):
         for suffix, old, new in [
+            ("", "0.2054", "0.0254"),
+            (".tr", "0,2054", "0,0254"),
+            ("", "20 +", "21 +"),
             ("", "= 4.648", "= 9.999"),
             (".tr", "= 4,648", "= 9,999"),
             ("", "Within the limit.", "Over the limit."),
